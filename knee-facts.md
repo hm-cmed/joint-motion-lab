@@ -1,5 +1,5 @@
 # 膝の小テスト｜事実票と出典
-2026-12-12 / v0.2。この事実票のIDは試作内のIDで、GitHub登録番号ではありません。
+2026-12-12 / v0.3。この事実票のIDは試作内のIDで、GitHub登録番号ではありません。
 
 ## KNEE-CC-01｜膝の屈曲と伸展
 膝を曲げる動きが屈曲、伸ばす動きが伸展。伸びた姿勢を0°とする表示では、屈曲で表示角が増え、伸展で減る。
@@ -20,7 +20,7 @@
 使用箇所：太もも側／下腿側の線分表示、設問1・4の背景
 
 ## 模型の仕様（事実ではない設計判断）
-側面2Dで、太もも側を固定し下腿側を1軸で回す自作模式図。膝蓋骨・筋・靭帯・骨の形や比率は描かない。回旋・並進、正常可動域、疼痛の評価は対象外。0°はこの教材の基準、その他の角度は作問用の例で、論文の測定値や正常値ではない。
+側面2Dで、太もも側を固定し下腿側を1軸で回す自作模式図。筋群は位置の目安だけを重ね、膝蓋骨・靭帯・骨や筋の詳細な形・比率は描かない。回旋・並進、正常可動域、疼痛の評価は対象外。0°はこの教材の基準、その他の角度は作問用の例で、論文の測定値や正常値ではない。
 
 ## 設問との対応
 - 設問1：KNEE-CC-01・02＋模型の姿勢A/B
@@ -36,3 +36,16 @@
 - S3：[Dawid Bączkowicz et al. J Clin Med. 2020;9(2):451. DOI 10.3390/jcm9020451.](https://www.mdpi.com/2077-0383/9/2/451) 出版者の末尾 ©欄、Method。
 - S4：[Kenichi Kono et al. BMC Musculoskelet Disord. 2022;23:326. DOI 10.1186/s12891-022-05267-z.](https://link.springer.com/article/10.1186/s12891-022-05267-z) 出版者の Rights and permissions、Methods・Results。
 
+
+## KNEE-CC-03｜膝の屈伸に関わる代表的な筋群
+
+太もも前側の大腿四頭筋は膝を伸ばす作用を持ち、後ろ側のハムストリングスは膝を曲げる作用を持つ。模型の色は筋群のおおまかな位置を示すのみで、活動、力、長さ、腱の付着部を表さない。表示のみで設問・採点は変更なし。
+
+- [OpenStax College / Rice University. Anatomy & Physiology（初版、2013）§11.6、PDF p.464](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/331/3/AnatomyPhysiology-OpenStax.pdf)：前後の位置・膝の屈伸作用、PDF p.2のライセンス表示。OpenStax College / Rice University: Download for free at http://cnx.org/content/col11496/latest/（参照は上記の2013年版アーカイブ）。
+- [Klein・Landry・Lattimer（2023）, Orthop J Sports Med, Introduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC10748927/)：両筋群の作用。DOI 10.1177/23259671231215848、Copyright and License。
+- [Kukić ほか（2022）, Biology, Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC9598811/)：大腿四頭筋と伸展。DOI 10.3390/biology11101490、Copyright and License。
+
+- [Jeong・Choi・Shin（2023）, Scientific Reports, Methods／Procedures・Fig. 2a](https://www.nature.com/articles/s41598-023-47376-2)：筋群の代表的な位置と屈伸での分類。DOI 10.1038/s41598-023-47376-2。
+- [Foo ほか（2019）, BMC Musculoskeletal Disorders, Abstract／Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6437839/)：ハムストリングスと屈曲。DOI 10.1186/s12891-019-2511-6。
+
+いずれも原典の [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 表示を確認。文章と色付き模式図は独自に作成し、原典の図や文は転載していない。試作内のIDで、正本のGitHub登録番号ではない。
