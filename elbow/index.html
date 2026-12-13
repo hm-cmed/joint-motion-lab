@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>肘の曲げ伸ばし｜動く解剖模型</title>
+<style>
+:root{color-scheme:dark;--bg:#0b131b;--panel:#101f2a;--line:#29404b;--ink:#f5f1e5;--muted:#acbfca;--mint:#a9efda;--red:#ff8a83;--blue:#83baff}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#17333c,var(--bg) 58%);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:clamp(18px,4vw,52px)}header{margin-bottom:22px}.eyebrow{font-size:.83rem;letter-spacing:.16em;color:var(--mint);font-weight:750}h1{font-size:clamp(2rem,6vw,4rem);line-height:1.12;letter-spacing:-.055em;margin:10px 0 12px}p{margin:0;color:var(--muted)}.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(285px,1fr);gap:16px}.stage,.control{border:1px solid var(--line);border-radius:20px;background:var(--panel);overflow:hidden}.stage{position:relative;background:#0c1a24}.badge{position:absolute;top:14px;left:14px;border:1px solid var(--line);border-radius:20px;color:var(--muted);padding:4px 11px;font-size:.79rem;pointer-events:none}svg{display:block;width:100%;height:auto}.control{padding:20px;align-self:start}.readout{display:flex;align-items:center;justify-content:space-between}.readout label{font-weight:700}output{font-size:2.5rem;font-variant-numeric:tabular-nums;color:var(--mint);line-height:1}input[type=range]{width:100%;accent-color:var(--mint);margin:18px 0 3px;cursor:pointer}.ends{display:flex;justify-content:space-between;color:var(--muted);font-size:.82rem}.buttons{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}button{font:inherit;background:#1b303e;border:1px solid #47616d;color:var(--ink);border-radius:9px;padding:8px 12px;cursor:pointer}button:hover{background:#284757}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:3px}#play{background:var(--mint);color:#0b2520;border-color:var(--mint);font-weight:750}fieldset{padding:12px 0 0;margin:0;border:0;border-top:1px solid var(--line)}legend{position:absolute;clip-path:inset(50%)}.checks{display:flex;flex-wrap:wrap;gap:8px 15px}input[type=checkbox]{accent-color:var(--mint)}.muscles{display:grid;gap:8px;margin-top:16px}.key{display:grid;grid-template-columns:9px 1fr;gap:10px;align-items:start;color:var(--muted);font-size:.88rem}.key b{color:var(--ink)}i{display:block;height:9px;width:9px;border-radius:50%;margin-top:7px;background:var(--red)}.key:nth-child(2) i{background:var(--blue)}footer{margin-top:16px;color:var(--muted);font-size:.84rem}footer a{color:var(--mint)}@media(max-width:730px){.layout{grid-template-columns:1fr}.control{padding:16px}.stage svg{max-height:49vh}.badge{top:7px;left:7px}}.callout text{font-size:17px;fill:#d7e4e8;paint-order:stroke;stroke:#0c1a24;stroke-width:5px;stroke-linejoin:round}.callout path{fill:none;stroke:#8ba9b9;stroke-width:1.3;stroke-linecap:round}
+</style><link rel="stylesheet" href="assessment.css">
+<main><header><div class="eyebrow">JOINT MOTION LAB / 上肢 01</div><h1>肘の曲げ伸ばし</h1><p>上腕を固定したまま前腕を動かし、屈曲・伸展と、主に働く筋を見分けましょう。</p></header>
+<div class="layout"><section class="stage" aria-label="模型"><span class="badge">側面からの模式図</span>
+<svg viewBox="0 0 560 475" role="img" aria-labelledby="diagram"><title id="diagram">上腕骨・橈骨・尺骨と上腕二頭筋・三頭筋の模式図</title>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#233644" opacity=".53"/></pattern><linearGradient id="bone"><stop stop-color="#a99a83"/><stop offset=".45" stop-color="#f5e9cd"/><stop offset="1" stop-color="#bfaa8c"/></linearGradient><linearGradient id="warm"><stop stop-color="#903b4d"/><stop offset=".55" stop-color="#ff887c"/><stop offset="1" stop-color="#bd4d5e"/></linearGradient><linearGradient id="cool"><stop stop-color="#32558b"/><stop offset=".55" stop-color="#85baff"/><stop offset="1" stop-color="#456ead"/></linearGradient></defs>
+<rect width="560" height="475" fill="url(#grid)"/><path d="M252 231V440" stroke="#7999a9" opacity=".4" stroke-dasharray="4 7"/><path id="arc" fill="none" stroke="#a9efda" stroke-width="2" stroke-dasharray="3 4" opacity=".7"/>
+<g fill="url(#bone)" stroke="#746b61" stroke-width="1.5"><path d="M248 64 C223 63 222 90 235 105 C244 126 245 164 243 192 C242 206 225 215 229 230 C234 247 270 250 277 234 C281 221 264 211 262 194 C259 156 258 126 267 109 C281 88 277 66 248 64Z"/>
+<g id="fore"><path d="M-20 -14 C-31 -6 -25 11 -19 23 C-13 43 -12 87 -10 126 L-10 182 Q-6 195 3 184 C8 172 3 123 1 103 C0 80 4 44 3 25 Q6 11 -4 8 Q-10 6 -10 -7 Q-11 -16 -20 -14Z"/><path d="M15 8 C8 10 8 18 13 25 Q17 31 15 43 C10 69 13 103 15 130 C17 157 13 171 11 182 Q18 197 29 187 Q34 183 30 174 C26 158 26 136 25 121 C21 93 20 72 23 47 Q27 34 23 25 Q31 19 26 11 Q21 4 15 8Z"/></g></g>
+<g id="muscleLayer"><path id="tendonB" fill="none" stroke="#ffc3ad" stroke-width="5" stroke-linecap="round"/><path id="tendonT" fill="none" stroke="#b8d7ff" stroke-width="5" stroke-linecap="round"/><path id="muscleB" fill="url(#warm)" stroke="#ffb0a4" stroke-width="1"/><path id="muscleT" fill="url(#cool)" stroke="#a4ccff" stroke-width="1"/><path id="fiberB" fill="none" stroke="#ffd6cb" opacity=".43"/><path id="fiberT" fill="none" stroke="#d1e8ff" opacity=".45"/></g>
+<circle cx="252" cy="231" r="7" fill="#0e242c" stroke="#a9efda" stroke-width="2"/><circle cx="252" cy="231" r="2.5" fill="#a9efda"/>
+<g class="callout" id="labels"><path d="M140 88H224"/><text x="66" y="94">上腕骨</text><path d="M150 231H238"/><text x="72" y="237" style="fill:#a9efda">肘の軸</text><path id="leadT" d="M159 153H197"/><text id="labT" x="17" y="159" style="fill:#a7cfff">上腕三頭筋</text><path id="leadB" d="M320 149H377"/><text id="labB" x="386" y="155" style="fill:#ffaca7">上腕二頭筋</text><path id="leadR"/><text id="labR">橈骨</text><path id="leadU"/><text id="labU">尺骨</text></g></svg></section>
+<section class="control" aria-label="模型の操作"><div class="readout"><label for="angle">肘の屈曲角度</label><output id="degrees" for="angle">55°</output></div><input id="angle" type="range" min="0" max="130" value="55" step="1"><div class="ends"><span>伸ばす</span><span>曲げる</span></div>
+<div class="buttons"><button type="button" id="play" aria-pressed="false">連続再生</button><button type="button" data-deg="0">伸展位</button><button type="button" data-deg="90">屈曲位 90°</button></div>
+<fieldset><legend>表示レイヤー</legend><div class="checks"><label><input id="musclesToggle" type="checkbox" checked> 筋肉</label><label><input id="labelsToggle" type="checkbox" checked> 名前</label></div></fieldset>
+<div class="muscles"><div class="key"><i></i><div><b>上腕二頭筋</b><br>肘を曲げる働きの一つ</div></div><div class="key"><i></i><div><b>上腕三頭筋</b><br>肘を伸ばす働きの一つ</div></div></div></section></div>
+<section class="control assessment" id="assessment" aria-labelledby="assessmentTitle"><div class="eyebrow">理解度チェック / 試作</div><h2 id="assessmentTitle">動きがわかったか、試してみる</h2>
+<div class="pick"><label for="level">対象・難易度</label><select id="level"><option value="begin">入門｜一般・初学者</option><option value="student">基礎｜医療系学生</option><option value="applied">応用｜運動の読み取り</option></select></div>
+<p id="outcome"></p><div class="buttons"><button type="button" id="practice">練習（形成的評価）</button><button type="button" id="exam">確認テスト（総括的評価の試作）</button></div>
+<p class="evalnote">各レベル・各モード3問。練習は回答ごとに解説し、確認テストは模型を隠して全問提出後に採点します。氏名・履歴は入力せず、回答は保存・送信しません。成績判定用ではありません。</p><div id="quiz"></div></section>
+<footer style="font-size:1rem"><p><strong>模型の範囲：</strong>側面から見た2Dの説明図。上腕を固定し、橈骨と尺骨が一体で動く一軸モデルです。角度は操作用で、正常可動域ではありません。回内・回外、靭帯、関節面の滑り、すべての筋は表示していません。筋の形・色は筋力・筋活動量を表しません。</p>
+<details style="margin-top:1rem"><summary>事実表と出典（CC BY 4.0）</summary>
+<ul>
+<li id="EL01"><strong>EL-01 屈曲・伸展：</strong>腕尺関節は蝶番関節で、肘の曲げ伸ばしに関わる。上腕を固定すると、屈曲で前腕が上腕に近づく。<br><a href="https://pressbooks.bccampus.ca/humanbiomechanics/chapter/9-6-anatomy-of-selected-synovial-joints/">資料A：OpenStax (2016), Biomechanics of Human Movement, §2.2.4「Elbow Joint」</a></li>
+<li id="EL02"><strong>EL-02 筋の作用：</strong>上腕二頭筋・上腕筋は肘の屈曲に関わり、上腕三頭筋は伸展に関わる。図は二頭筋と三頭筋を代表として表示。<br><a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/">資料B：Douglas College (2017), Human Anatomy &amp; Physiology I, 1st ed., §11.5「Muscles That Move the Forearm」</a></li>
+<li id="EL03"><strong>EL-03 回内・回外：</strong>前腕の回内・回外には橈尺関節での橈骨の回旋が関わる。本模型は回旋を再現しない（資料A）。</li>
+</ul>
+<p>参照箇所の本文を確認し、日本語に要約しました。図・設問は独自作成。原図・原設問の転載なし。EL番号はこの教材内の参照番号（GitHub事実表の登録番号ではありません）。<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>（両資料とも個別に明記された例外を除く）。</p></details></footer></main>
+<script>
+const $=id=>document.getElementById(id),attr=(id,k,v)=>$(id).setAttribute(k,v),path=(id,v)=>attr(id,'d',v);
+let degrees=55,playing=false,frame=null,start=null,startAngle=55;
+function position(angle,x,y){const t=angle*Math.PI/180;return [252+x*Math.cos(t)+y*Math.sin(t),231-x*Math.sin(t)+y*Math.cos(t)];}
+function spindle(id,topX,topY,botX,botY,width,bend){
+ const dx=botX-topX,dy=botY-topY,n=Math.hypot(dx,dy)||1,px=-dy/n,py=dx/n;
+ const p=(t,w)=>[topX+dx*t+px*w,topY+dy*t+py*w].join(' ');
+ path(id,'M '+p(0,0)+' C '+p(.2,bend+width)+' '+p(.68,bend+width)+' '+p(1,0)+' C '+p(.7,bend-width)+' '+p(.25,bend-width)+' '+p(0,0)+' Z');
+ path(id==='muscleB'?'fiberB':'fiberT','M '+p(.12,0)+' Q '+p(.47,bend*1.35)+' '+p(.9,0));
+}
+function boneLabel(line,label,pt,x,y){path(line,'M '+pt.join(' ')+' L '+(x-8)+' '+(y-5));attr(label,'x',x);attr(label,'y',y);}
+function draw(a){degrees=Math.max(0,Math.min(130,Math.round(a)));$('angle').value=degrees;$('degrees').value=degrees+'°';const k=degrees/130;
+ attr('fore','transform','translate(252 231) rotate('+(-degrees)+')');
+ const b=position(degrees,17,43),t=position(degrees,-19,-9),a1=position(degrees,0,63);
+ path('arc',degrees?'M 252 294 A 63 63 0 0 0 '+a1.join(' '):'');
+ const bx=293+14*k,by=200-31*k,tx=213,ty=181+23*k;
+ spindle('muscleB',281,98,bx,by,17,-6);
+ spindle('muscleT',226,91,tx,ty,13,9);
+ path('tendonB','M '+bx+' '+by+' Q '+(281+32*k)+' '+(223-13*k)+' '+b.join(' '));
+ path('tendonT','M '+tx+' '+ty+' Q 221 '+(218+8*k)+' '+t.join(' '));
+ const rp=position(degrees,22,132),up=position(degrees,-5,110),xr=Math.min(500,Math.max(320,rp[0]+24)),xu=Math.min(500,Math.max(307,up[0]+25));
+ boneLabel('leadR','labR',rp,xr,rp[1]+15);boneLabel('leadU','labU',up,xu,up[1]-12);
+}
+function show(){const m=$('musclesToggle').checked;$('muscleLayer').style.display=m?'':'none';$('labels').style.display=$('labelsToggle').checked?'':'none';for(const id of ['leadT','leadB','labT','labB'])$(id).style.display=m?'':'none';}
+function stop(){playing=false;if(frame!==null)cancelAnimationFrame(frame);frame=null;start=null;$('play').textContent='連続再生';$('play').setAttribute('aria-pressed','false');}
+function tick(now){if(!playing)return;if(start===null)start=now;const phase=(startAngle/130+(now-start)/2700)%2;draw(130*(phase<=1?phase:2-phase));frame=requestAnimationFrame(tick);}
+$('play').addEventListener('click',()=>{if(playing){stop();return;}playing=true;start=null;startAngle=degrees;$('play').textContent='一時停止';$('play').setAttribute('aria-pressed','true');frame=requestAnimationFrame(tick);});
+$('angle').addEventListener('input',e=>{stop();draw(+e.target.value);});
+document.querySelectorAll('[data-deg]').forEach(b=>b.addEventListener('click',()=>{stop();draw(+b.dataset.deg);}));
+for(const id of ['musclesToggle','labelsToggle'])$(id).addEventListener('change',show);
+draw(55);show();
+</script><script src="questions.js"></script><script src="evaluate.js"></script></html>
