@@ -4,6 +4,7 @@
 
 - [膝の屈曲・伸展](knee/index.html)：動く模型と練習4問。
 - [肘の屈曲・伸展](elbow/index.html)：動く模型と、3段階の難易度・各3問の練習／確認テスト。事実表と出典は教材内。
+- [前腕の回内・回外](forearm/index.html)：動く模型と練習・まとめテスト各4問。[事実票と出典](forearm/facts.md)。
 
 - [体幹の回旋](trunk/index.html)：動く模型と基本・応用の小テスト。[事実票と出典](trunk/facts.md)。
 

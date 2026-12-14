@@ -1,0 +1,26 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>前腕の回内・回外 | Joint Motion Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f6;color:#142e3c;font:16px/1.65 system-ui,sans-serif}main{max-width:1020px;margin:auto;padding:24px 16px 42px}a{color:#075974}header{margin:14px 0 22px}h1{font-size:clamp(30px,6vw,49px);line-height:1.13;margin:7px 0 10px}h2{margin:0;font-size:22px}.tag{letter-spacing:.16em;color:#315b6f;font-weight:700;font-size:.78rem}.grid{display:grid;grid-template-columns:1.06fr 1fr;gap:16px}.card{min-width:0;background:#fff;border:1px solid #d1e0e7;border-radius:17px;padding:16px}.visual{position:relative;background:#102b3a;border-radius:13px;color:#fff;padding:10px;margin:10px 0}.visual svg{display:block;width:100%;max-height:340px}output{display:block;font-weight:750;margin-left:6px}.row{display:flex;gap:7px;flex-wrap:wrap}button{border:1px solid #7897a4;background:white;color:#123445;border-radius:8px;min-height:44px;padding:6px 12px;font:inherit;cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #c16307;outline-offset:2px}button[aria-pressed=true],.primary{background:#13536b;color:#fff;border-color:#13536b}.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:.9rem}.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:4px}.muted{color:#425d6d;font-size:.89rem}fieldset{margin:12px 0;border:1px solid #d1e0e7;border-radius:9px;padding:9px}legend{font-weight:700}label.opt{display:flex;align-items:center;gap:8px;min-height:44px;padding:2px 5px}p{margin:8px 0}#result{font-weight:700;min-height:24px}.feedback{display:block;color:#164d63;font-size:.9rem}.source{margin-top:16px}svg text{font:14px system-ui,sans-serif;fill:#e9f2f8}.fine{font-size:12px;fill:#bdced7}@media(max-width:720px){.grid{grid-template-columns:1fr}}
+</style>
+<main><a href="../">← 部位一覧</a><header><span class="tag">JOINT MOTION LAB / 上肢 / 03</span><h1>前腕の回内・回外</h1><p>肘の位置を変えずに手のひらを返すと、前腕の二本の骨はどう動くでしょうか。</p></header>
+<div class="grid"><section class="card"><h2>二本の骨を見比べる</h2>
+<div class="visual"><output id="pose" for="slider">回外位</output>
+<svg viewBox="0 0 360 325" role="img" aria-label="肘を上、手側を下に置いた前腕の模式図。紫の橈骨が灰色の尺骨を横切る様子を示します。">
+<text x="12" y="28">肘側</text><text x="12" y="298">手側</text>
+<path d="M165 48 Q154 94 161 165 T164 267" fill="none" stroke="#b8cbd4" stroke-width="20" stroke-linecap="round"/>
+<path id="radius" fill="none" stroke="#d1afff" stroke-width="16" stroke-linecap="round"/><circle cx="224" cy="54" r="14" fill="#d1afff"/><circle id="end" cy="264" r="11" fill="#d1afff"/>
+<g id="muscle" hidden style="display:none"><path id="teres" stroke="#ff9c78" stroke-width="12" stroke-linecap="round"/><path id="quad" stroke="#ff9c78" stroke-width="10" stroke-linecap="round"/><text x="232" y="130" class="fine">円回内筋</text><text x="232" y="235" class="fine">方形回内筋</text></g>
+<g id="ligament" hidden style="display:none"><ellipse cx="224" cy="54" rx="22" ry="19" fill="none" stroke="#79dfb9" stroke-width="4" stroke-dasharray="5 3"/><text class="fine" x="250" y="60">輪状靱帯</text></g>
+<text class="fine" x="12" y="318">尺骨を固定した投影図（右前腕・模式）</text>
+</svg></div>
+<div class="leg"><span><i class="dot" style="background:#9875c9"></i>橈骨</span><span><i class="dot" style="background:#94aab7"></i>尺骨</span><span id="ml" hidden><i class="dot" style="background:#cc6038"></i>回内筋の位置目安</span></div>
+<div class="row"><button id="play" class="primary" aria-pressed="false">連続再生</button><button data-v="0" aria-pressed="true">回外位</button><button data-v="50" aria-pressed="false">中間位</button><button data-v="100" aria-pressed="false">回内位</button></div>
+<label for="slider" class="muted">回外から回内まで手動操作（角度ではありません）</label><input id="slider" aria-label="回外から回内まで" type="range" min="0" max="100" value="0" style="width:100%">
+<div class="row"><button id="mt" aria-pressed="false">回内筋を表示</button><button id="lt" aria-pressed="false">輪状靱帯を表示</button></div>
+<p class="muted">尺骨を固定して、橈骨の相対的な動きだけを強調しています。関節面や筋の収縮、可動域は測れません。</p></section>
+<section class="card"><h2>小テスト・4問</h2><p class="muted">練習は回答ごとに解説。まとめテストは採点後に解説を表示します。</p>
+<div class="row"><button data-mode="practice" aria-pressed="true">練習</button><button data-mode="test" aria-pressed="false">まとめテスト</button></div>
+<form id="quiz"></form><div id="result" role="status"></div>
+<div class="row"><button id="score" class="primary">採点する</button><button id="reset">やり直す</button></div></section></div>
+<section class="card source"><h2>事実票と出典</h2><p><a href="facts.md">事実票 FA-01〜FA-04</a>。図と設問は独自作成、回答データは保存・送信しません。</p><p>[A] <a href="https://pressbooks.bccampus.ca/humanbiomechanics/chapter/9-5-types-of-body-movements/">回内・回外 §2.2.3</a> ／ [B] <a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/">前腕の筋 §11.5</a> ／ [C] <a href="https://pressbooks.bccampus.ca/humanbiomechanics/chapter/9-6-anatomy-of-selected-synovial-joints/">肘と輪状靱帯 §2.2.4</a>（各章CC BY 4.0、例外あり）</p></section></main>
+<script src="lesson.js"></script></html>
