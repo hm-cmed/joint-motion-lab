@@ -1,0 +1,47 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>肩の外転 | Joint Motion Lab</title><style>
+*{box-sizing:border-box}body{margin:0;background:#eef4f8;color:#173149;font:16px/1.65 system-ui,sans-serif}header{background:#12344c;color:white;padding:24px max(16px,calc((100vw - 960px)/2))}h1{margin:0;font-size:clamp(1.8rem,4vw,2.6rem)}main{max-width:960px;margin:auto;padding:16px}section,details{background:white;border:1px solid #ccdbe5;border-radius:15px;padding:16px;margin-bottom:14px}h2{margin:0 0 10px}svg{display:block;width:100%;max-height:380px;background:#f7fbfe;border-radius:12px}button,select{font:inherit;border:1px solid #527590;border-radius:8px;background:white;color:#173149;padding:8px 11px;min-height:44px;cursor:pointer}button:first-child,button[type=submit]{background:#175d77;color:white}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ee933f;outline-offset:2px}.controls{display:flex;gap:7px;flex-wrap:wrap;margin-block:12px}[hidden]{display:none!important}label{display:block;padding:4px}input[type=range]{width:min(100%,360px)}fieldset{border:1px solid #cedbe5;border-radius:8px;margin:12px 0;padding:10px}legend{font-weight:700}small{font-size:.9rem}.feedback,#score{font-weight:bold;color:#175d77}:root{--deltoid:#a73761;--supraspinatus:#00766d}.key{color:var(--deltoid)}.supra-key{color:var(--supraspinatus);margin-left:.6rem}a{color:#104e84}summary{cursor:pointer;font-weight:bold}</style>
+<header><small>JOINT MOTION LAB / 上肢</small><h1>肩の外転</h1>腕を体の横から上げる動きを、骨と筋の位置から見る。</header><main>
+<section id="model"><h2>動きを観察する</h2>
+<svg viewBox="0 0 450 310" role="img" aria-label="肩付近の前面模式図。上腕が体側から横に開く">
+<path d="M40 296V124Q50 82 125 76L189 81Q204 97 197 119L174 150L165 296" fill="#e4edf4" stroke="#aec0ce" stroke-width="2"/>
+<path d="M81 98Q132 81 185 99L174 124L126 167L94 139Z" fill="#9ecddd" stroke="#40778a" stroke-width="3"/>
+<path d="M77 85Q133 70 180 86" fill="none" stroke="#80b1c5" stroke-width="9" stroke-linecap="round"/>
+<path d="M203 262 A151 151 0 0 0 354 111" stroke="#a8bac8" stroke-width="2" stroke-dasharray="5 7" fill="none"/>
+<text x="94" y="194" fill="#24455d" font-size="16">肩甲骨</text>
+<g id="arm" transform="rotate(0 203 111)">
+<path d="M203 116Q195 154 201 200L208 225" stroke="#ce9b46" stroke-width="26" stroke-linecap="round" fill="none"/>
+<path d="M203 116Q195 154 201 200L208 225" stroke="#ffe0a0" stroke-width="20" stroke-linecap="round" fill="none"/>
+<circle cx="203" cy="111" r="17" fill="#ffe0a0" stroke="#ce9b46" stroke-width="3"/></g>
+<g id="muscles"><path id="delt" fill="var(--deltoid)"/><path id="supra" fill="none" stroke="var(--supraspinatus)" stroke-width="9" stroke-linecap="round"/></g>
+<circle cx="203" cy="111" r="3" fill="#173149"/>
+<text id="boneLabel" x="232" y="215" fill="#24455d" font-size="16">上腕骨</text></svg>
+<div class="controls"><button id="play" type="button" aria-pressed="false">連続再生</button><button id="zero" type="button">腕を下ろす</button><button id="ninety" type="button">横に上げる</button></div>
+<label for="angle">図の角度：<output id="deg">0°</output></label><input id="angle" type="range" min="0" max="90" value="0"><label><input id="layer" type="checkbox" checked> 筋肉を表示 <span class="key">■ 三角筋</span> <span class="supra-key">━ 棘上筋</span></label>
+<p><small>肩甲骨を固定した前面模式図です。角度は図の設定値で、正常可動域ではありません。肩甲骨の動き、筋力・腱の走行、靭帯、痛みは評価できません。筋の輪郭は位置の目安です。</small></p></section>
+<section><h2>小テスト・4問</h2><label for="mode">解き方</label><select id="mode"><option value="practice">練習：各問の解説をすぐ表示</option><option value="exam">まとめ：モデルを隠し、採点後に解説</option></select><form id="quiz"><div id="questions"></div><button type="submit">採点する</button></form><p id="score" role="status"></p><button id="reset" type="button">やり直す</button></section>
+<details><summary>根拠となる事実票（この教材用）</summary><ol>
+<li id="SH01"><strong>SH-01</strong> 肩外転は上腕を体幹の側方へ離す運動。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/9-5-types-of-body-movements/">A：§9.5</a></li>
+<li id="SH02"><strong>SH-02</strong> 肩甲上腕関節では上腕骨頭と肩甲骨の関節窩が向かい合う。<a href="https://pressbooks.bccampus.ca/humanbiomechanics/chapter/9-6-anatomy-of-selected-synovial-joints/">B：§2.2.4 Shoulder Joint</a></li>
+<li id="SH03"><strong>SH-03</strong> 三角筋は上腕の外転に働く。棘上筋も外転に関与する。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/">A：§11.5 Muscles That Move the Humerus</a></li>
+<li id="SH04"><strong>SH-04</strong> 棘上筋は腱板を構成する4筋の一つ。肩甲骨を固定した本図は、腕を上げる際の肩甲骨の運動を再現しない。<a href="https://pressbooks.bccampus.ca/humanbiomechanics/chapter/9-6-anatomy-of-selected-synovial-joints/">B：§2.2.4</a>（第2文はモデル仕様）</li>
+</ol><p>A：Douglas College, <a href="https://pressbooks.bccampus.ca/dcbiol11031109/">Human Anatomy and Physiology I</a> 第1版（2017）。B：<a href="https://pressbooks.bccampus.ca/humanbiomechanics/chapter/9-6-anatomy-of-selected-synovial-joints/">Biomechanics of Human Movement §2.2.4</a>（OpenStax, 2016由来）。両資料は <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>（個別注記を除く）。同じ教材に由来し、独立した裏づけとは数えません。図・問題は新規作成。事実票は教材用で、正式登録・専門家監修済みを意味しません。回答は保存・送信しません。</p></details></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), point=(a,r)=>[203+r*Math.sin(a*Math.PI/180),111+r*Math.cos(a*Math.PI/180)];
+let angle=0,frame=0,started=null;
+function render(a){angle=a;const [x,y]=point(a,85),[u,v]=point(a,17),[bx,by]=point(a,106);$("arm").setAttribute("transform","rotate("+(-a)+" 203 111)");$("delt").setAttribute("d","M180 81 Q214 73 225 100 Q"+(x+20)+" "+(y-10)+" "+x+" "+y+" Q"+(x-13)+" "+(y-20)+" 185 104 Z");$("supra").setAttribute("d","M124 98 Q159 82 184 99 Q194 102 "+u+" "+(v-10));$("boneLabel").setAttribute("x",Math.min(375,bx+18));$("boneLabel").setAttribute("y",by+16);$("angle").value=Math.round(a);$("deg").textContent=Math.round(a)+"°"}
+function stop(){if(frame)cancelAnimationFrame(frame);frame=0;started=null;$("play").textContent="連続再生";$("play").setAttribute("aria-pressed","false")}
+function tick(t){if(started===null)started=t;render(45-45*Math.cos((t-started)/680));frame=requestAnimationFrame(tick)}
+$("play").onclick=()=>{if(frame){stop();return}$("play").textContent="一時停止";$("play").setAttribute("aria-pressed","true");frame=requestAnimationFrame(tick)};
+$("zero").onclick=()=>{stop();render(0)};$("ninety").onclick=()=>{stop();render(90)};$("angle").oninput=e=>{stop();render(+e.target.value)};$("layer").onchange=e=>$("muscles").style.display=e.target.checked?"":"none";
+const data=[
+["基本","腕を体側から横へ上げる方向の動きは？",["内転","外転","伸展"],1,"体幹の側方へ上腕が離れるのは外転です。","SH01"],
+["基本","肩甲上腕関節で上腕骨頭が向かい合うのは？",["肩甲骨の関節窩","鎖骨の胸骨端","胸骨の柄"],0,"上腕骨頭と肩甲骨の関節窩で肩甲上腕関節を作ります。","SH02"],
+["標準","外転に関わる筋の組み合わせは？",["上腕二頭筋と上腕三頭筋","棘下筋と大円筋","三角筋と棘上筋"],2,"三角筋は外転に働き、棘上筋も外転に関与します。","SH03"],
+["応用","この図だけでは判断できないのは？",["上腕を動かした方向","図での上腕の傾き","実際に腕を上げたときの肩甲骨の動き"],2,"図の肩甲骨は固定されているため、実際の肩甲骨の動きは読み取れません。","SH04"]];
+function feedback(i,v){const item=data[i], el=$("fb"+i);el.replaceChildren();const a=document.createElement("a");a.href="#"+item[5];a.textContent="根拠 "+item[5].replace("SH","SH-");a.onclick=()=>{document.querySelector("details").open=true};el.append((v===item[3]?"正解。":"不正解。")+item[4]+" ",a)}
+function init(){stop();$("model").hidden=$("mode").value==="exam";$("score").textContent="";$("questions").innerHTML=data.map((d,i)=>"<fieldset><legend>"+(i+1)+". ["+d[0]+"] "+d[1]+"</legend>"+d[2].map((v,j)=>'<label><input required type="radio" name="q'+i+'" value="'+j+'"> '+v+"</label>").join("")+'<p class="feedback" aria-live="polite" id="fb'+i+'"></p></fieldset>').join("")}
+$("quiz").onchange=e=>{if(e.target.type!=="radio")return;$("score").textContent="";if($("mode").value==="practice")feedback(+e.target.name.slice(1),+e.target.value);else data.forEach((_,i)=>$("fb"+i).replaceChildren())};
+$("quiz").onsubmit=e=>{e.preventDefault();const f=new FormData($("quiz"));let score=0;data.forEach((d,i)=>{const v=Number(f.get("q"+i));score+=v===d[3];feedback(i,v)});$("score").textContent="結果："+score+" / "+data.length+" 問正解"};
+$("mode").onchange=init;$("reset").onclick=init;render(0);init();
+</script></html>
