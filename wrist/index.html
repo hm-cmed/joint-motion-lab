@@ -1,0 +1,56 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>手関節の屈曲・伸展｜Joint Motion Lab</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f1;color:#122d30;font:16px/1.7 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:22px}h1{font-size:clamp(26px,5vw,48px);line-height:1.2;margin:.2em 0}.eyebrow{letter-spacing:.13em;font-weight:700;color:#32645e}.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}section,details{background:white;border-radius:18px;padding:18px;border:1px solid #ccdcd7;margin-bottom:14px}svg{width:100%;height:auto;background:#f6faf8;border-radius:12px;display:block}button{border:1px solid #32645e;background:#fff;color:#123d3a;border-radius:8px;padding:9px 11px;font:inherit;cursor:pointer;margin:4px 4px 4px 0}button[aria-pressed=true],#grade{background:#16534b;color:#fff}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #815324;outline-offset:3px}fieldset{margin:9px 0;border:1px solid #bdcfca;border-radius:8px}label.option{display:block;cursor:pointer;padding:3px}legend{font-weight:700}.legend{font-size:.9rem}.a{color:#8c2859}.b{color:#006258}.c{color:#63439a}.feedback{background:#edf3f1;padding:8px;margin:5px 0;border-radius:8px}.muted{font-size:.9rem;color:#405c5e}a{color:#115a52}h2{margin-top:0}.stage-note{margin:.5em 0}[hidden]{display:none!important}@media(max-width:720px){.grid{grid-template-columns:1fr}main{padding:12px}section{padding:13px}}
+</style></head><body><main><a id="hub" href="../index.html">部位一覧</a>
+<p class="eyebrow">JOINT MOTION LAB / 上肢</p><h1>手関節の屈曲・伸展</h1>
+<p>手のひらを下に向け、前腕を固定した側面図です。手のひら側へ曲げる屈曲（掌屈）と、手の甲側へ反らす伸展（背屈）を見比べます。</p>
+<div class="grid"><section id="model"><h2>動きを見る</h2>
+<svg viewBox="0 0 440 322" role="img" aria-labelledby="st sd"><title id="st">手関節の屈曲・伸展の側面模式図</title><desc id="sd">固定した前腕が左、動く手が右。上が手の甲側、下が手のひら側。</desc>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="#52756e"/></marker></defs>
+<text x="30" y="37" fill="#355952" font-size="17" font-weight="700">手の甲側</text><text x="30" y="287" fill="#355952" font-size="17" font-weight="700">手のひら側</text>
+<path d="M216 153 H414" stroke="#809e94" stroke-dasharray="5 6"/>
+<path d="M391 125 Q385 85 347 54 M391 181 Q385 225 347 252" fill="none" stroke="#52756e" stroke-width="2" marker-end="url(#arr)"/>
+<text x="292" y="34" fill="#355952" font-size="17" font-weight="700">伸展</text><text x="292" y="284" fill="#355952" font-size="17" font-weight="700">屈曲</text>
+<path d="M27 127 Q61 120 107 124 L192 135 Q211 137 223 149 L222 158 Q210 169 192 170 L105 184 Q55 188 27 179Z" fill="#e8dbc2" stroke="#655742" stroke-width="3"/>
+<text x="63" y="160" fill="#594a36" font-size="17">前腕（固定）</text>
+<g id="hand"><path d="M216 139 Q231 132 248 136 L282 133 Q296 134 314 140 L355 146 Q369 147 370 154 Q368 163 354 164 L308 163 287 167 Q267 181 249 177 L224 164Z" fill="#e8dbc2" stroke="#655742" stroke-width="3"/><path d="M243 150 Q277 140 295 150 L351 154 M256 154 Q265 169 282 163" fill="none" stroke="#9a8468" stroke-width="2"/><text x="302" y="156" fill="#594a36" font-size="13" text-anchor="middle">手</text></g>
+<g id="muscles" fill="none" stroke-linecap="round"><path id="flexor" stroke="#8c2859" stroke-width="7"/><path id="extensor" stroke="#006258" stroke-width="7" stroke-dasharray="10 7"/><text x="57" y="228" fill="#8c2859" font-size="18" font-weight="700">A</text><text x="57" y="94" fill="#006258" font-size="18" font-weight="700">B</text></g>
+<circle cx="216" cy="153" r="6" fill="#143f39"/><path d="M216 161 V206" stroke="#52756e"/><text x="216" y="225" fill="#355952" font-size="15" text-anchor="middle">手関節</text></svg>
+<p id="pose" class="stage-note">基準位</p><div><button id="play" aria-pressed="false">連続再生</button><button data-p="0" aria-pressed="true">基準位</button><button data-p="39" aria-pressed="false">屈曲（掌屈）</button><button data-p="-39" aria-pressed="false">伸展（背屈）</button></div>
+<label><input id="layer" type="checkbox" checked> 筋・腱の模式表示</label>
+<p id="key" class="legend"><b class="a">A 実線：橈側手根屈筋</b>（屈曲に働く）<br><b class="b">B 破線：長橈側手根伸筋</b>（伸展に働く）</p>
+<p class="muted">手根部を一つの回転点に簡略化しています。筋・腱線は手のひら側と手の甲側の位置関係だけを示します。正確な付着部、筋活動や力、橈屈・尺屈、指の動き、正常可動域は示していません。</p></section>
+<section><h2>小テスト</h2><div><button id="practice" aria-pressed="true">練習：すぐ解説</button><button id="check" aria-pressed="false">確認：最後に採点</button></div><p id="hint" class="muted">モデルを見ながら回答できます。</p><div id="qs"></div><button id="grade">採点する</button><p id="score" role="status"></p></section></div>
+<details><summary>事実票・出典</summary><ul>
+<li id="wr01">WR-01：手関節の屈曲・伸展は、手を手のひら側・手の甲側に向ける反対方向の動き。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/9-5-types-of-body-movements/">Douglas College Human Anatomy and Physiology I（第1版、2017年）§9.5 Flexion and Extension</a>。</li>
+<li id="wr02">WR-02：橈側手根屈筋（FCR）は前腕の手のひら側にあり、手関節の屈曲に寄与する。<a href="https://www.mdpi.com/2075-1729/12/2/188">Eschweiler et al., Life 2022;12(2):188、§2と表3</a>。</li>
+<li id="wr03">WR-03：長橈側手根伸筋（ECRL）は前腕の手の甲側にあり、手関節の伸展に寄与する。同論文 §2と表3。</li>
+<li id="wrm">WR-M：教材上の仮定。前腕を固定し、手を平面内の一軸で動かす。</li></ul>
+<p class="muted">出典は各ページで <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> を確認（特記のある素材を除く）。原図・本文の転載はせず、図と設問は新規作成。事実票は教材内の暫定版です。回答は保存・送信しません。</p></details></main>
+<script>
+const $=s=>document.querySelector(s),poses=[...document.querySelectorAll('[data-p]')];
+let raf=0,angle=0,playing=false,started=null,phase=0;
+function draw(a,label){angle=a;$('#hand').setAttribute('transform','rotate('+a+' 216 153)');
+ const rad=a*Math.PI/180;
+ const target=(x,y)=>[216+x*Math.cos(rad)-y*Math.sin(rad),153+x*Math.sin(rad)+y*Math.cos(rad)].map(v=>v.toFixed(1)).join(' ');
+ $('#flexor').setAttribute('d','M80 214 Q155 207 196 180 Q212 172 '+target(61,19));
+ $('#extensor').setAttribute('d','M80 97 Q155 108 194 124 Q217 130 '+target(61,-20));
+ if(label)$('#pose').textContent=label;
+}
+function stop(){playing=false;cancelAnimationFrame(raf);$('#play').textContent='連続再生';$('#play').setAttribute('aria-pressed','false')}
+function loop(t){if(!playing)return;if(started===null)started=t;const a=39*Math.sin(phase+(t-started)/690);draw(a,Math.abs(a)<3?'基準位付近':a>0?'屈曲側（手のひら側）':'伸展側（手の甲側）');raf=requestAnimationFrame(loop)}
+$('#play').onclick=()=>{if(playing){stop();return}playing=true;phase=Math.asin(Math.max(-1,Math.min(1,angle/39)));started=null;poses.forEach(b=>b.setAttribute('aria-pressed','false'));$('#play').textContent='一時停止';$('#play').setAttribute('aria-pressed','true');raf=requestAnimationFrame(loop)};
+poses.forEach(b=>b.onclick=()=>{stop();poses.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw(Number(b.dataset.p),b.textContent)});
+$('#layer').onchange=e=>{$('#muscles').style.display=e.target.checked?'':'none';$('#key').hidden=!e.target.checked};
+const questions=[
+ ['基本｜手のひら側へ手を曲げる運動は？',['伸展（背屈）','屈曲（掌屈）','前腕の回外'],1,'手のひら側に曲がるのが屈曲です。この図では下向きです。','WR-01'],
+ ['基本｜手関節の屈曲に働く筋は？',['橈側手根屈筋','長橈側手根伸筋','どちらも伸展にだけ働く'],0,'橈側手根屈筋（A）は屈曲に寄与します。','WR-02'],
+ ['応用｜模型の手が基準位から手の甲側へ動くときの、運動とそれに寄与する筋は？',['屈曲／橈側手根屈筋','伸展／橈側手根屈筋','伸展／長橈側手根伸筋'],2,'手の甲側への運動は伸展で、長橈側手根伸筋（B）が寄与します。','WR-01・03'],
+ ['応用｜この模型だけでは何を判断できない？',['２つの運動の向きの違い','基準位と曲げた姿勢の違い','この姿勢で実際に各筋が出している力'],2,'色・線種は筋を見分けるためのもので、筋活動や力を表しません。','WR-M']];
+let exam=false,locked=false,ans=[];
+function feedback(i){const q=questions[i];return (ans[i]===q[2]?'正解。':'正答：'+q[1][q[2]]+'。')+q[3]+'（'+q[4]+'）'}
+function reset(useExam){exam=useExam;locked=false;ans=[];$('#model').hidden=exam;if(exam)stop();$('#practice').setAttribute('aria-pressed',String(!exam));$('#check').setAttribute('aria-pressed',String(exam));$('#hint').textContent=exam?'モデルを隠し、全問回答後に解説を表示します。':'モデルを見ながら回答できます。';$('#score').textContent='';$('#qs').innerHTML=questions.map((q,i)=>'<fieldset><legend>'+q[0]+'</legend>'+q[1].map((o,j)=>'<label class="option"><input type="radio" name="q'+i+'" value="'+j+'"> '+o+'</label>').join('')+'<p class="feedback" id="fb'+i+'" aria-live="polite" hidden></p></fieldset>').join('');document.querySelectorAll('#qs input').forEach((el)=>el.onchange=()=>{if(locked)return;const i=Number(el.name.slice(1));ans[i]=Number(el.value);$('#score').textContent='';if(!exam)show(i)})}
+function show(i){const el=$('#fb'+i);el.hidden=false;el.textContent=feedback(i)}
+$('#practice').onclick=()=>reset(false);$('#check').onclick=()=>reset(true);
+$('#grade').onclick=()=>{if(questions.some((_,i)=>ans[i]===undefined)){$('#score').textContent='未回答の設問があります。';return}$('#score').textContent=questions.filter((q,i)=>ans[i]===q[2]).length+' / '+questions.length+' 問正解';if(exam){questions.forEach((_,i)=>show(i));locked=true;document.querySelectorAll('#qs input').forEach(x=>x.disabled=true)}};
+if(location.protocol==='file:')$('#hub').hidden=true;draw(0);reset(false);
+</script></body></html>

@@ -1,0 +1,55 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>肩甲骨の挙上｜Joint Motion Lab</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f1;color:#122d30;font:16px/1.7 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:22px}h1{font-size:clamp(26px,5vw,48px);line-height:1.2;margin:.2em 0}.eyebrow{letter-spacing:.13em;font-weight:700;color:#32645e}.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}section,details{background:white;border-radius:18px;padding:18px;border:1px solid #ccdcd7;margin-bottom:14px}svg{width:100%;height:auto;background:#f6faf8;border-radius:12px;display:block}button{border:1px solid #32645e;background:#fff;color:#123d3a;border-radius:8px;padding:9px 11px;font:inherit;cursor:pointer;margin:4px 4px 4px 0}button[aria-pressed=true],#grade{background:#16534b;color:#fff}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #815324;outline-offset:3px}fieldset{margin:9px 0;border:1px solid #bdcfca;border-radius:8px}label.option{display:block;cursor:pointer;padding:3px}legend{font-weight:700}.legend{font-size:.9rem}.a{color:#8c2859}.b{color:#006258}.c{color:#63439a}.feedback{background:#edf3f1;padding:8px;margin:5px 0;border-radius:8px}.muted{font-size:.9rem;color:#405c5e}a{color:#115a52}h2{margin-top:0}.stage-note{margin:.5em 0}[hidden]{display:none!important}@media(max-width:720px){.grid{grid-template-columns:1fr}main{padding:12px}section{padding:13px}}
+</style></head><body><main><a id="hub" href="../index.html">部位一覧</a>
+<p class="eyebrow">JOINT MOTION LAB / 肩甲帯</p><h1>肩甲骨の挙上</h1>
+<p>肩をすくめるときの肩甲骨の動きです。背中側から見た模式図で、胸郭を基準に右の肩甲骨が上がる様子を観察します。</p>
+<div class="grid"><section id="model"><h2>動きを見る</h2>
+<svg viewBox="0 0 420 344" role="img" aria-labelledby="st sd"><title id="st">肩甲骨の挙上を示す背面模式図</title><desc id="sd">画面右が本人の右。固定した胸郭に対し、右肩甲骨が上へ移動します。左肩甲骨は比較用の固定表示です。</desc>
+<defs><marker id="sa" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#315d54"/></marker></defs>
+<path d="M166 21 Q170 52 149 67 Q98 70 63 94 Q42 106 38 137 L45 204 L79 207 L86 315 H334 L341 207 L375 204 L382 137 Q378 106 357 94 Q322 70 271 67 Q250 52 254 21" fill="#eaf1ed" stroke="#81988e" stroke-width="2"/>
+<text x="210" y="17" text-anchor="middle" font-size="15" fill="#315d54">背面</text>
+<path d="M210 46 V316 M125 136 Q170 119 207 128 M295 136 Q250 119 213 128 M116 162 Q162 145 205 151 M304 162 Q258 145 215 151 M116 187 Q162 170 205 176 M304 187 Q258 170 215 176 M124 215 Q165 195 205 202 M296 215 Q255 195 215 202 M133 240 Q168 221 205 228 M287 240 Q252 221 215 228" fill="none" stroke="#b2c1b9" stroke-width="2"/>
+<path d="M164 120 Q131 124 101 111 Q88 106 87 117 L99 143 Q114 158 119 193 L146 235 Q151 239 153 231 L170 154Z" fill="#dae5df" stroke="#789489" stroke-width="2"/>
+<text x="48" y="257" font-size="14" fill="#315d54">左（比較用）</text>
+<path d="M251 122 Q280 127 319 108 Q334 104 335 118 L320 143 Q307 158 301 193 L276 235 Q271 239 268 231 L250 156Z" fill="none" stroke="#7e9990" stroke-width="2" stroke-dasharray="4 5"/>
+<g id="scapula"><path d="M251 122 Q280 127 319 108 Q334 104 335 118 L320 143 Q307 158 301 193 L276 235 Q271 239 268 231 L250 156Z" fill="#eddfc5" stroke="#655742" stroke-width="3"/><path d="M251 147 Q286 147 319 121 Q328 115 335 118" fill="none" stroke="#9a8468" stroke-width="3"/><path d="M291 202 L323 229" stroke="#655742" stroke-width="1.5"/><text x="323" y="249" text-anchor="middle" font-size="16" fill="#584936">右肩甲骨</text></g>
+<path d="M367 211 V111" stroke="#315d54" stroke-width="2" marker-end="url(#sa)"/><text x="383" y="175" font-size="15" fill="#315d54">上</text>
+<text x="209" y="285" text-anchor="middle" font-size="15" fill="#315d54">胸郭（固定）</text>
+<g id="muscles" stroke-linecap="round" fill="none"><path id="trap" stroke="#8c2859" stroke-width="8"/><path id="levator" stroke="#006258" stroke-width="7" stroke-dasharray="8 6"/><text x="303" y="59" font-size="18" fill="#8c2859" font-weight="700">A</text><text x="231" y="80" font-size="18" fill="#006258" font-weight="700">B</text></g></svg>
+<p id="pose">基準位</p><div><button id="play" aria-pressed="false">連続再生</button><button data-p="0" aria-pressed="true">基準位</button><button data-p="14" aria-pressed="false">小さく挙上</button><button data-p="29" aria-pressed="false">大きく挙上</button></div>
+<label><input id="layer" type="checkbox" checked> 筋の模式表示</label>
+<p id="key" class="legend"><b class="a">A 実線：僧帽筋上部</b><br><b class="b">B 破線：肩甲挙筋</b></p>
+<p class="muted">ここでは右肩甲骨の上下移動だけを取り出しました。筋線は模式的な位置の目印で、付着部や筋活動の測定値ではありません。実際に伴う鎖骨・上腕骨の動き、肩甲骨の回転、正常範囲は表示しません。</p></section>
+<section><h2>小テスト</h2><div><button id="practice" aria-pressed="true">練習：すぐ解説</button><button id="check" aria-pressed="false">確認：最後に採点</button></div><p id="hint" class="muted">モデルを見ながら回答できます。</p><div id="qs"></div><button id="grade">採点する</button><p id="score" role="status"></p></section></div>
+<details><summary>事実票・出典</summary><ul>
+<li>SC-01：肩をすくめると肩甲骨は胸郭に対して上方へ動く。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/">Douglas College Human Anatomy and Physiology I 第1版（2017年）§11.5、表8</a>。</li>
+<li>SC-02：僧帽筋は肩甲骨の挙上に働き、そのうち上部線維をここに示す。上記表8、および下記論文の表2。</li>
+<li>SC-03：肩甲挙筋も挙上に働く。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12734928/">Electromyographic Patterns of Scapular Muscles During Four Variations of Protraction–Retraction Exercises, Life 2025;15(12):1840、表2</a>の挙上による等尺性測定課題を参照。挙上時の筋力や貢献割合を比較したものではない。</li>
+<li>SC-M：教材上、片側肩甲骨だけを上下に平行移動。</li></ul>
+<p class="muted">出典の <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> を確認（特記素材を除く）。図・設問は新規作成。事実票は教材内の暫定版。回答は保存・送信しません。</p></details></main>
+<script>
+const $=s=>document.querySelector(s),poses=[...document.querySelectorAll('[data-p]')];
+let raf=0,lift=0,playing=false,started=null,startPhase=0;
+function draw(n,label){lift=n;$('#scapula').setAttribute('transform','translate(0 '+(-n)+')');
+ $('#trap').setAttribute('d','M211 42 Q261 56 320 '+(111-n));
+ $('#levator').setAttribute('d','M218 61 Q233 88 251 '+(126-n));
+ if(label)$('#pose').textContent=label;
+}
+function stop(){playing=false;cancelAnimationFrame(raf);$('#play').textContent='連続再生';$('#play').setAttribute('aria-pressed','false')}
+function loop(t){if(!playing)return;if(started===null)started=t;const ph=startPhase+(t-started)/730;const n=14.5*(1-Math.cos(ph));draw(n,n<1?'基準位付近':Math.sin(ph)>=0?'挙上方向｜上へ':'基準位に戻る方向｜下へ');raf=requestAnimationFrame(loop)}
+$('#play').onclick=()=>{if(playing){stop();return}playing=true;started=null;startPhase=Math.acos(Math.max(-1,Math.min(1,1-lift/14.5)));poses.forEach(b=>b.setAttribute('aria-pressed','false'));$('#play').textContent='一時停止';$('#play').setAttribute('aria-pressed','true');raf=requestAnimationFrame(loop)};
+poses.forEach(b=>b.onclick=()=>{stop();poses.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw(Number(b.dataset.p),b.textContent)});
+$('#layer').onchange=e=>{$('#muscles').style.display=e.target.checked?'':'none';$('#key').hidden=!e.target.checked};
+const questions=[
+ ['基本｜肩をすくめたときの肩甲骨の動きは？',['下制','挙上','外旋'],1,'肩甲骨が胸郭に対して上へ移動するのが挙上です。','SC-01'],
+ ['基本｜挙上に働く筋の組み合わせは？',['僧帽筋上部と肩甲挙筋','大胸筋と上腕三頭筋','上腕二頭筋と橈側手根屈筋'],0,'僧帽筋上部と肩甲挙筋は、肩甲骨の挙上に働きます。','SC-02・03'],
+ ['応用｜肩甲骨の挙上と上腕の外転を見分けるには？',['どちらも肘が曲がるかを見る','どちらも肩甲骨の上方移動だけを見る','肩甲骨が胸郭に対して上がるか、上腕が体側から離れるかを見る'],2,'ここで示す挙上は肩甲骨の上方移動です。上腕の外転とは観察する部位と動きが違います。','SC-01・SC-M'],
+ ['応用｜この模式図から直接は読み取れないのは？',['右肩甲骨が基準位より上か下か','挙上を示している側','挙上中に僧帽筋と肩甲挙筋が出す力の割合'],2,'筋線は位置の目印です。色や線種、長さから筋力の割合は判断できません。','SC-M']];
+let exam=false,locked=false,ans=[];
+function feedback(i){const q=questions[i];return (ans[i]===q[2]?'正解。':'正答：'+q[1][q[2]]+'。')+q[3]+'（'+q[4]+'）'}
+function reset(useExam){exam=useExam;locked=false;ans=[];$('#model').hidden=exam;if(exam)stop();$('#practice').setAttribute('aria-pressed',String(!exam));$('#check').setAttribute('aria-pressed',String(exam));$('#hint').textContent=exam?'モデルを隠し、全問回答後に解説を表示します。':'モデルを見ながら回答できます。';$('#score').textContent='';$('#qs').innerHTML=questions.map((q,i)=>'<fieldset><legend>'+q[0]+'</legend>'+q[1].map((o,j)=>'<label class="option"><input type="radio" name="q'+i+'" value="'+j+'"> '+o+'</label>').join('')+'<p class="feedback" id="fb'+i+'" aria-live="polite" hidden></p></fieldset>').join('');document.querySelectorAll('#qs input').forEach((el)=>el.onchange=()=>{if(locked)return;const i=Number(el.name.slice(1));ans[i]=Number(el.value);$('#score').textContent='';if(!exam)show(i)})}
+function show(i){const el=$('#fb'+i);el.hidden=false;el.textContent=feedback(i)}
+$('#practice').onclick=()=>reset(false);$('#check').onclick=()=>reset(true);
+$('#grade').onclick=()=>{if(questions.some((_,i)=>ans[i]===undefined)){$('#score').textContent='未回答の設問があります。';return}$('#score').textContent=questions.filter((q,i)=>ans[i]===q[2]).length+' / '+questions.length+' 問正解';if(exam){questions.forEach((_,i)=>show(i));locked=true;document.querySelectorAll('#qs input').forEach(x=>x.disabled=true)}};
+if(location.protocol==='file:')$('#hub').hidden=true;draw(0);reset(false);
+</script></body></html>
