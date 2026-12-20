@@ -1,0 +1,42 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>頸部の左右回旋｜Joint Motion Lab</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf4f2;color:#182e32;font:1rem/1.65 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:20px}h1{line-height:1.25}section,details{background:#fff;padding:clamp(15px,3vw,26px);border:1px solid #bed5ce;border-radius:16px;margin:16px 0}a{color:#155c55}button,select{min-height:44px;border:1px solid #1a6f64;border-radius:8px;padding:6px 12px;background:#fff;color:#153837;font:inherit}button[aria-pressed=true],#grade{background:#145a51;color:white}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #a64824;outline-offset:2px}.controls{display:flex;flex-wrap:wrap;gap:8px}svg{display:block;width:min(100%,440px);margin:auto;background:#f1f8f5;border-radius:12px}.a{color:#9b3058;font-weight:700}.b{color:#145a69;font-weight:700}fieldset{border:1px solid #9bb8af;border-radius:7px;margin:15px 0;padding:12px}legend{font-weight:700}label.option{display:block;padding:7px 2px}.feedback{margin:4px 0}.label{font-weight:650}li{margin:.3em 0}.muscle{fill:none;stroke-width:6;stroke-linecap:round;opacity:.34}.scm{stroke:#9b3058}.spl{stroke:#145a69;stroke-dasharray:6 9}.muscle.is-active{stroke-width:11;opacity:1}.muscle-key{margin:.55em 0}.muscle-key small{display:block}.linekey{display:inline-block;width:1.6em;border-top:4px solid;vertical-align:middle;margin-right:.25em}.b .linekey{border-top-style:dashed} [hidden]{display:none!important}</style></head><body><main>
+<a href="../index.html">教材一覧</a><h1>頸部の左右回旋</h1><p>肩は正面に向けたまま。頭だけを左右に回すとき、どちら側の筋がその動きを助けるか見てみましょう。</p>
+<section aria-labelledby="model"><h2 id="model">動く模型｜真上から見る</h2>
+<svg viewBox="0 0 340 226" role="img" aria-labelledby="fig"><title id="fig">肩を固定した上面模式図。鼻先が左右へ回り、ピンクの実線で胸鎖乳突筋、青緑の破線で頭板状筋、太い線で回旋を助ける側を示す。</title>
+<path d="M24 190 Q35 148 105 140 L235 140 Q305 148 316 190 L300 210 H40Z" fill="#d0e2d9" stroke="#466b61" stroke-width="2"/><path d="M170 22V209" stroke="#577670" stroke-dasharray="5 6"/><text x="20" y="42" fill="#304d49" font-size="14">本人の左</text><text x="320" y="42" text-anchor="end" fill="#304d49" font-size="14">本人の右</text><text x="63" y="190" text-anchor="middle" fill="#304d49" font-size="12">肩は固定</text>
+<g id="head" transform="rotate(0 170 116)"><ellipse cx="170" cy="111" rx="48" ry="54" fill="#c7e2ed" stroke="#233c51" stroke-width="3"/><path d="M157 61 L170 44 L183 61" fill="#c7e2ed" stroke="#233c51" stroke-width="3"/><path d="M170 96V53" stroke="#233c51" stroke-width="3"/></g>
+<g id="muscleLayer" aria-hidden="true">
+<path id="scmL" class="muscle scm"/><path id="scmR" class="muscle scm"/>
+<path id="splL" class="muscle spl"/><path id="splR" class="muscle spl"/>
+</g>
+<text x="170" y="23" text-anchor="middle" fill="#304d49" font-size="13">正面側</text><text x="170" y="222" text-anchor="middle" fill="#304d49" font-size="13">背中側</text>
+</svg>
+<p id="pose" class="label">正面</p><div class="controls"><button id="play" type="button" aria-pressed="false">連続再生</button><button id="left" type="button">左を向く</button><button id="center" type="button">正面</button><button id="right" type="button">右を向く</button><button id="layer" type="button" aria-controls="muscleLayer muscles" aria-pressed="true">筋肉を表示</button></div>
+<div id="muscles"><p class="muscle-key"><span class="a"><span class="linekey" aria-hidden="true"></span>胸鎖乳突筋（実線）</span>：<span id="s">左→右回旋 ／ 右→左回旋</span><br><span class="b"><span class="linekey" aria-hidden="true"></span>頭板状筋（破線）</span>：<span id="t">左→左回旋 ／ 右→右回旋</span></p><small>太線は、その方向への回旋を助ける側の例です。筋力や筋活動の強さを示すものではありません。</small></div>
+<p><small>上面から見た学習用の模式図です。筋の走行は見やすく単純化しており、正確な形・深さ・付着範囲を示しません。角度も正常可動域ではありません。</small></p></section>
+<section><h2>小テスト｜4問</h2><label for="mode">解説の表示：</label> <select id="mode"><option value="practice">練習：1問ずつ</option><option value="exam">まとめ：採点後</option></select><form id="quiz"><div id="qs"></div><div class="controls"><button id="grade">採点する</button><button type="reset">リセット</button></div><p id="score" aria-live="polite"></p></form></section>
+<details><summary>事実表と出典</summary><ul><li>NC-01：上位頸椎では、第1頸椎（環椎）と第2頸椎（軸椎）の間の回旋が、頭を左右に向ける動きに関わる。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/9-4-synovial-joints/">§9.4「Pivot Joint」</a></li><li>NC-02：片側の胸鎖乳突筋は頭を反対側へ向ける作用を持つ。</li><li>NC-03：片側の頭板状筋は頭を同じ側へ向ける作用を持つ。NC-02と03は<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-3-axial-muscles-of-the-head-neck-and-back/">§11.3 Table 5</a>。</li></ul><p>出典：Douglas College Human Anatomy and Physiology I（第1版、Rice University、<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0、別途明記箇所を除く</a>）。本文は独自に記述し、図・問題も独自作成。IDは本教材内のみ。学習用で、診断・成績判定には使用しません。回答は保存・送信しません。</p></details>
+</main><script>
+const $=id=>document.getElementById(id), play=$('play'), layer=$('layer'), head=$('head');let running=false, frame=0, start=0, last='';
+// The cranial ends rotate with the head; lower ends remain fixed.
+const paths=[['scmL',-1,130,126,101,163],['scmR',1,210,126,239,163],['splL',-1,137,151,156,193],['splR',1,203,151,184,193]];
+function drawMuscles(v){const a=v*Math.PI/180,c=Math.cos(a),s=Math.sin(a);for(const [id,side,x,y,bx,by] of paths){const hx=170+(x-170)*c-(y-116)*s,hy=116+(x-170)*s+(y-116)*c;$(id).setAttribute('d',`M ${bx} ${by} Q ${(bx+hx)/2+side*7} ${(by+hy)/2} ${hx} ${hy}`)}}
+function paint(v){drawMuscles(v);head.setAttribute('transform','rotate('+v+' 170 116)');let side=Math.abs(v)<4?'正面':v<0?'左':'右';if(side===last)return;last=side;for(const [id,on] of [['scmL',side==='右'],['scmR',side==='左'],['splL',side==='左'],['splR',side==='右']])$(id).classList.toggle('is-active',on);$('pose').textContent=side==='正面'?side:side+'を向く';$('s').textContent=side==='正面'?'左→右回旋 ／ 右→左回旋':(side==='左'?'右側':'左側')+'が回旋を助ける';$('t').textContent=side==='正面'?'左→左回旋 ／ 右→右回旋':side+'側が回旋を助ける';}
+function stop(){running=false;cancelAnimationFrame(frame);play.textContent='連続再生';play.setAttribute('aria-pressed','false')}
+function tick(now){if(!running)return;if(!start)start=now;paint(Math.sin((now-start)/750)*52);frame=requestAnimationFrame(tick)}
+play.onclick=()=>{if(running){stop();return}running=true;start=0;play.textContent='一時停止';play.setAttribute('aria-pressed','true');frame=requestAnimationFrame(tick)};
+for(const [id,v] of [['left',-52],['center',0],['right',52]])$(id).onclick=()=>{stop();paint(v)};
+layer.onclick=()=>{const x=$('muscles');x.hidden=!x.hidden;$('muscleLayer').style.display=x.hidden?'none':'';layer.setAttribute('aria-pressed',String(!x.hidden))};paint(0);
+const data=[
+['基本｜頭を右へ向ける回旋を助ける胸鎖乳突筋は？',['右','左','左右の区別はない'],1,'片側の胸鎖乳突筋は反対側への回旋を助けます。［NC-02］'],
+['基本｜右頭板状筋が片側で働くとき、回旋はどちら向き？',['右','左','回旋への作用はない'],0,'頭板状筋の片側作用は同側回旋です。［NC-03］'],
+['応用｜頭を左へ向ける作用を持つ組合せは？',['左胸鎖乳突筋と右頭板状筋','左胸鎖乳突筋と左頭板状筋','右胸鎖乳突筋と左頭板状筋'],2,'胸鎖乳突筋は反対側、頭板状筋は同じ側へ回すためです。［NC-02/03］'],
+['構造｜頭を左右へ向ける動きに関わる、環椎と軸椎の組合せは？',['C2とC3','C1とC2','C6とC7'],1,'環椎はC1、軸椎はC2です。この部位は頸部回旋に関与します。［NC-01］']];
+$('qs').innerHTML=data.map(([q,o],i)=>'<fieldset><legend>'+(i+1)+'. '+q+'</legend>'+o.map((x,j)=>'<label class="option"><input type="radio" name="q'+i+'" value="'+j+'"> '+x+'</label>').join('')+'<p class="feedback" id="f'+i+'" aria-live="polite"></p></fieldset>').join('');
+function answer(i){const el=document.querySelector('input[name=q'+i+']:checked');return el?Number(el.value):-1}
+function feedback(i){let v=answer(i);$('f'+i).textContent=v<0?'未回答。'+data[i][3]:(v===data[i][2]?'正解。':'不正解。')+data[i][3]}
+function clear(){for(let i=0;i<data.length;i++)$('f'+i).textContent='';$('score').textContent=''}
+$('quiz').addEventListener('change',e=>{if(!e.target.name.startsWith('q'))return;if($('mode').value==='exam')clear();else{$('score').textContent='';feedback(Number(e.target.name.slice(1)))}});
+$('mode').onchange=()=>{$('quiz').reset();clear()};$('quiz').onreset=clear;
+$('quiz').onsubmit=e=>{e.preventDefault();if(data.some((_,i)=>answer(i)<0)){$('score').textContent='4問すべてに回答してください。';return}let total=data.filter((x,i)=>answer(i)===x[2]).length;data.forEach((_,i)=>feedback(i));$('score').textContent=total+' / 4 問正解';};
+</script></body></html>
