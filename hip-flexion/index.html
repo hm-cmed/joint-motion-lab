@@ -1,0 +1,54 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>股関節の屈曲・伸展方向｜Joint Motion Lab</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f1;color:#122d30;font:16px/1.7 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:22px}h1{font-size:clamp(26px,5vw,48px);line-height:1.2;margin:.2em 0}.eyebrow{letter-spacing:.13em;font-weight:700;color:#32645e}.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}section,details{background:white;border-radius:18px;padding:18px;border:1px solid #ccdcd7;margin-bottom:14px}svg{width:100%;height:auto;background:#f6faf8;border-radius:12px;display:block}button{border:1px solid #32645e;background:#fff;color:#123d3a;border-radius:8px;padding:9px 11px;font:inherit;cursor:pointer;margin:4px 4px 4px 0}button[aria-pressed=true],#grade{background:#16534b;color:#fff}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #815324;outline-offset:3px}fieldset{margin:9px 0;border:1px solid #bdcfca;border-radius:8px}label.option{display:block;cursor:pointer;padding:3px}legend{font-weight:700}.legend{font-size:.9rem}.a{color:#8c2859}.b{color:#006258}.c{color:#965100}.feedback{background:#edf3f1;padding:8px;margin:5px 0;border-radius:8px}.muted{font-size:.9rem;color:#405c5e}a{color:#115a52}h2{margin-top:0}.stage-note{margin:.5em 0}[hidden]{display:none!important}@media(max-width:720px){.grid{grid-template-columns:1fr}main{padding:12px}section{padding:13px}}
+</style><style>button{min-height:44px}#pose{font-weight:700}.legend b{display:inline-block}</style></head><body><main><a id="hub" href="../index.html">部位一覧</a><p class="eyebrow">JOINT MOTION LAB / 下肢</p><h1>股関節の屈曲</h1><p>横から見た骨盤と大腿の動き。太ももを前へ上げる屈曲と、元へ戻る伸展方向を、腸腰筋と大腿直筋の模式表示で学びます。</p><div class="grid"><section id="model"><h2>動きを見る</h2>
+<svg viewBox="0 0 400 348" role="img" aria-labelledby="st sd"><title id="st">股関節の屈曲を横から見た模式図</title><desc id="sd">右が前方。骨盤を固定し、膝を伸ばした状態の大腿が前に回転する。大腰筋、腸骨筋、大腿直筋の位置を異なる色と線種で模式表示。</desc>
+<text x="18" y="24" font-size="15" fill="#405c5e">後方 ←</text><text x="382" y="24" text-anchor="end" font-size="15" fill="#405c5e">→ 前方</text>
+<path d="M145 136 V326" stroke="#7d9990" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M94 42 Q112 32 116 54L112 99 95 108Z" fill="#e8dbc2" stroke="#655742" stroke-width="2"/>
+<path d="M93 78Q112 66 132 78Q154 72 175 88L184 109 169 128 160 143 132 146 115 131 95 120 87 98Z" fill="#e8dbc2" stroke="#655742" stroke-width="3"/>
+<text x="82" y="60" font-size="13" text-anchor="end" fill="#405c5e">腰部</text><text x="75" y="102" font-size="13" text-anchor="end" fill="#405c5e">骨盤</text>
+<g id="thigh">
+<path d="M135 132Q141 120 151 129L162 143 153 164 154 241Q165 253 154 263L137 263Q125 253 137 242L135 164 130 145Z" fill="#e8dbc2" stroke="#655742" stroke-width="3"/>
+<path d="M137 269 Q145 263 153 269 L151 321 139 321Z" fill="#e8dbc2" stroke="#655742" stroke-width="3"/>
+<ellipse cx="160" cy="255" rx="5" ry="10" fill="#e8dbc2" stroke="#655742" stroke-width="2"/>
+
+</g><text id="femurLabel" text-anchor="end" font-size="13" fill="#405c5e">大腿骨</text>
+<path d="M146 309 Q253 313 306 213" fill="none" stroke="#325d53" stroke-width="2" stroke-dasharray="5 4"/><path d="M294 219 L306 213 304 227" fill="none" stroke="#325d53" stroke-width="2"/><text x="279" y="315" font-size="13" fill="#325d53">屈曲の向き</text>
+<g id="muscles" fill="none" stroke-linecap="round"><path id="psoas" stroke="#8c2859" stroke-width="10"/><path id="iliacus" stroke="#965100" stroke-width="7" stroke-dasharray="2 5"/><path id="rectus" stroke="#006258" stroke-width="9" stroke-dasharray="12 7"/><text x="139" y="59" font-size="17" font-weight="bold" fill="#8c2859">A1</text><text x="183" y="91" font-size="17" font-weight="bold" fill="#965100">A2</text><text id="blabel" font-size="17" font-weight="bold" fill="#006258">B</text></g>
+<circle cx="145" cy="136" r="5" fill="#1b403c"/><text x="69" y="157" font-size="13" fill="#405c5e">股関節</text><path d="M107 152 L139 138" stroke="#405c5e" stroke-width="1.5"/>
+</svg>
+<p id="pose" class="stage-note">基準位</p><div><button id="play" aria-pressed="false">連続再生</button><button data-p="0" aria-pressed="true">基準位</button><button data-p="30" aria-pressed="false">軽く屈曲</button><button data-p="60" aria-pressed="false">大きく屈曲</button></div>
+<label><input id="layer" type="checkbox" checked> 筋の模式表示</label><p id="key" class="legend"><b class="a">A1 実線：大腰筋</b><br><b class="c">A2 点線：腸骨筋</b><br>大腰筋と腸骨筋を合わせた腸腰筋は、股関節の屈曲に働く<br><b class="b">B 破線：大腿直筋</b><br>股関節屈曲・膝伸展に働く</p><p class="muted">筋の位置は概略です。骨盤を固定し、膝の角度を保ったまま、股関節のみを矢状面で動かします。角度は作問例であり、正常可動域ではありません。力や筋活動、靱帯、立位のバランスは表示しません。</p></section>
+<section><h2>小テスト</h2><div><button id="practice" aria-pressed="true">練習：すぐ解説</button><button id="check" aria-pressed="false">確認：最後に採点</button></div><p id="hint" class="muted">モデルを見ながら回答できます。</p><div id="qs"></div><button id="grade">採点する</button><p id="score" role="status"></p></section></div>
+<details><summary>事実票・出典</summary><ul>
+<li>HF-01：大腿を前方へ持ち上げる股関節の運動は屈曲、後方へ戻る方向は伸展。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/9-5-types-of-body-movements/">Douglas College 第1版 §9.5（Flexion and Extension）</a></li>
+<li>HF-02：腸腰筋は大腰筋と腸骨筋からなり、股関節屈曲に働く。<a href="https://pressbooks.bccampus.ca/dcbiol110311092nded/chapter/unit-15-muscle-anatomy-and-movement/">第2版 Unit 15、表7</a></li>
+<li>HF-03：大腿直筋は大腿前面の筋で、股関節屈曲を補助し、膝関節伸展にも働く。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs/">第1版 §11.6、図3の説明と本文</a></li>
+<li>HF-M：模式図は骨盤の位置と膝の角度を固定し、股関節の矢状面運動だけを示す教材上の仮定。</li></ul><p class="muted">Douglas College Human Anatomy and Physiology I（第1版・2017、第2版・2019、各章の特記を除き <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）。版は異なりますが同一教材系統です。原図や原文は転用せず、独自の図・設問を作成。事実票は正式登録前。回答の保存・送信はありません。</p></details></main>
+<script>
+const $=(s)=>document.querySelector(s),poses=[...document.querySelectorAll('[data-p]')];let raf=0,angle=0,playing=false,started=null;
+function draw(a,label){angle=a;$('#thigh').setAttribute('transform','rotate('+(-a)+' 145 136)');
+const r=-a*Math.PI/180;const target=(x,y)=>[145+x*Math.cos(r)-y*Math.sin(r),136+x*Math.sin(r)+y*Math.cos(r)];const xy=(p)=>p.map(v=>v.toFixed(1)).join(' ');
+const fl=target(-14,80);$('#femurLabel').setAttribute('x',fl[0]-5);$('#femurLabel').setAttribute('y',fl[1]);const near=target(7,26),mid=target(21,64),end=target(15,113);
+$('#psoas').setAttribute('d','M118 46 Q131 99 '+xy(near));
+$('#iliacus').setAttribute('d','M153 98 Q167 113 '+xy(near));
+$('#rectus').setAttribute('d','M175 109 Q'+xy(mid)+' '+xy(end));const labelPoint=target(35,74);$('#blabel').setAttribute('x',labelPoint[0]);$('#blabel').setAttribute('y',labelPoint[1]);
+if(label)$('#pose').textContent=label+' ｜ 模型の角度 '+Math.round(a)+'°'}
+function stop(){playing=false;cancelAnimationFrame(raf);$('#play').textContent='連続再生';$('#play').setAttribute('aria-pressed','false')}
+function loop(t){if(!playing)return;if(started===null)started=t;const d=(t-started)/650,a=30*(1-Math.cos(d));draw(a,a<1?'基準位付近':Math.sin(d)>=0?'屈曲方向｜大腿を前へ':'伸展方向｜基準位へ戻る');raf=requestAnimationFrame(loop)}
+$('#play').onclick=()=>{if(playing){stop();return}playing=true;started=null;poses.forEach(b=>b.setAttribute('aria-pressed','false'));$('#play').textContent='一時停止';$('#play').setAttribute('aria-pressed','true');raf=requestAnimationFrame(loop)};
+poses.forEach(b=>b.onclick=()=>{stop();poses.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw(Number(b.dataset.p),b.textContent)});
+$('#layer').onchange=e=>{$('#muscles').style.display=e.target.checked?'':'none';$('#key').hidden=!e.target.checked};
+const questions=[
+['基本｜大腿を身体の前へ持ち上げる股関節の運動は？',['外転','屈曲','内転'],1,'大腿を前方に上げる動きが股関節屈曲です。','HF-01'],
+['基本｜腸腰筋を構成する筋の組み合わせは？',['大腰筋と腸骨筋','中殿筋と小殿筋','大腿直筋と外側広筋'],0,'腸腰筋は大腰筋と腸骨筋からなります。','HF-02'],
+['応用｜股関節屈曲と膝関節伸展の両方に働く筋は？',['腸骨筋','大殿筋','大腿直筋'],2,'大腿直筋は股関節屈曲を補助し、膝関節伸展にも働きます。','HF-03'],
+['応用｜このモデルで判断できることは？',['学習者の正常可動域','大腿が前方へ動く向き','筋が発揮する力の大きさ'],1,'骨盤の位置と膝の角度を固定した概略図です。大腿の動く向きは見られますが、個人の可動域や筋力は測定できません。','HF-M']];
+let exam=false,locked=false,ans=[];
+function feedback(i){const q=questions[i];return (ans[i]===q[2]?'正解。':'正答：'+q[1][q[2]]+'。')+q[3]+'（'+q[4]+'）'}
+function reset(useExam){exam=useExam;locked=false;ans=[];$('#model').hidden=exam;if(exam)stop();$('#practice').setAttribute('aria-pressed',String(!exam));$('#check').setAttribute('aria-pressed',String(exam));$('#hint').textContent=exam?'モデルを隠し、全問回答後に解説を表示します。':'モデルを見ながら回答できます。';$('#score').textContent='';$('#qs').innerHTML=questions.map((q,i)=>'<fieldset><legend>'+q[0]+'</legend>'+q[1].map((o,j)=>'<label class="option"><input type="radio" name="q'+i+'" value="'+j+'"> '+o+'</label>').join('')+'<p class="feedback" id="fb'+i+'" aria-live="polite" hidden></p></fieldset>').join('');document.querySelectorAll('#qs input').forEach((el)=>el.onchange=()=>{if(locked)return;const i=Number(el.name.slice(1));ans[i]=Number(el.value);$('#score').textContent='';if(!exam)show(i)})}
+function show(i){const el=$('#fb'+i);el.hidden=false;el.textContent=feedback(i)}
+$('#practice').onclick=()=>reset(false);$('#check').onclick=()=>reset(true);
+$('#grade').onclick=()=>{if(questions.some((_,i)=>ans[i]===undefined)){$('#score').textContent='未回答の設問があります。';return}$('#score').textContent=questions.filter((q,i)=>ans[i]===q[2]).length+' / '+questions.length+' 問正解';if(exam){questions.forEach((_,i)=>show(i));locked=true;document.querySelectorAll('#qs input').forEach(x=>x.disabled=true)}};
+if(location.protocol==='file:')$('#hub').hidden=true;draw(0,'基準位');reset(false);
+</script></body></html>

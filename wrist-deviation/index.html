@@ -1,0 +1,75 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>手関節の橈屈・尺屈｜Joint Motion Lab</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f1;color:#122d30;font:16px/1.7 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:22px}h1{font-size:clamp(26px,5vw,48px);line-height:1.2;margin:.2em 0}.eyebrow{letter-spacing:.13em;font-weight:700;color:#32645e}.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}section,details{background:white;border-radius:18px;padding:18px;border:1px solid #ccdcd7;margin-bottom:14px}svg{width:100%;height:auto;background:#f6faf8;border-radius:12px;display:block}button{border:1px solid #32645e;background:#fff;color:#123d3a;border-radius:8px;padding:9px 11px;font:inherit;cursor:pointer;margin:4px 4px 4px 0}button[aria-pressed=true],#grade{background:#16534b;color:#fff}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #815324;outline-offset:3px}fieldset{margin:9px 0;border:1px solid #bdcfca;border-radius:8px}label.option{display:block;cursor:pointer;padding:3px}legend{font-weight:700}.legend{font-size:.9rem}.a{color:#8c2859}.b{color:#006258}.c{color:#965100}.feedback{background:#edf3f1;padding:8px;margin:5px 0;border-radius:8px}.muted{font-size:.9rem;color:#405c5e}a{color:#115a52}h2{margin-top:0}.stage-note{margin:.5em 0}[hidden]{display:none!important}@media(max-width:720px){.grid{grid-template-columns:1fr}main{padding:12px}section{padding:13px}}
+</style><style>
+button{min-height:44px}#pose{font-weight:700}.legend b{display:inline-block}.swatch{display:inline-block;width:1.4em;vertical-align:middle;margin-right:.35em;border-top:4px solid}.b .swatch{border-top-style:dashed}#model svg text{paint-order:stroke;stroke:#f6faf8;stroke-width:2px;stroke-linejoin:round}#questionArea{min-width:0}
+</style></head><body><main><a id="hub" href="../index.html">部位一覧</a><p class="eyebrow">JOINT MOTION LAB / 上肢</p><h1>手関節の橈屈・尺屈</h1>
+<p>前腕を固定して手を親指側・小指側へ傾けます。手関節の掌屈・背屈とは別の運動です。橈側手根屈筋と尺側手根屈筋の働きを観察しましょう。</p><div class="grid"><section id="model"><h2>動きを見る</h2>
+<svg viewBox="0 0 400 410" role="img" aria-labelledby="st sd"><title id="st">右手の掌側から見た橈屈・尺屈模式図</title><desc id="sd">前腕を固定。親指は左、小指は右。手全体が基準位から左右に傾く。赤紫の実線Aは橈側手根屈筋、青緑の破線Bは尺側手根屈筋。</desc>
+<text x="18" y="24" font-size="15" fill="#405c5e">親指側・橈側</text><text x="382" y="24" font-size="15" text-anchor="end" fill="#405c5e">小指側・尺側</text>
+<text x="200" y="45" font-size="12" fill="#405c5e" text-anchor="middle">右手・掌側（模式）</text>
+<path d="M200 57V370" stroke="#91a9a2" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M146 377 Q155 286 154 221 L247 221 Q244 285 256 377Z" fill="#e9efed" stroke="#b3c9c2" stroke-width="2"/>
+<!-- paired forearm bones: radius is broader at distal end -->
+<path d="M174 374 Q171 297 162 253L156 237Q155 222 171 220L195 226Q202 239 191 252L190 374Z" fill="#e8dbc2" stroke="#655742" stroke-width="2.5"/>
+<path d="M216 374L216 252Q208 244 210 233Q213 226 226 228L234 238Q236 249 229 256L235 374Z" fill="#e8dbc2" stroke="#655742" stroke-width="2.5"/>
+<text x="105" y="279" font-size="14" fill="#405c5e">橈骨</text><path d="M139 275L169 263" stroke="#405c5e" stroke-width="1.4"/>
+<text x="286" y="279" font-size="14" fill="#405c5e">尺骨</text><path d="M282 275L231 264" stroke="#405c5e" stroke-width="1.4"/>
+<g id="hand">
+<!-- hand outline, with thumb on radius side -->
+<path d="M164 224Q153 205 146 190L117 161Q110 153 116 146Q122 139 132 146L156 165L156 95Q156 84 166 84Q177 84 177 95L177 111L180 61Q181 49 191 49Q202 49 202 61L202 110L204 76Q205 65 215 65Q226 65 226 76L226 126L230 107Q232 96 240 98Q250 99 250 109L250 173Q250 203 237 224Z" fill="#f0f3ee" stroke="#b3c9c2" stroke-width="2"/>
+<!-- carpal block: stylized, no individual identification -->
+<path d="M164 218Q160 205 172 199L229 198Q241 204 237 218L225 225H177Z" fill="#e8dbc2" stroke="#655742" stroke-width="2"/>
+<path d="M164 211L238 211M184 201L183 223M203 200L204 225M221 199L222 223" fill="none" stroke="#a89476" stroke-width="1.4"/>
+<!-- metacarpals and phalanges -->
+<g fill="none" stroke="#655742" stroke-width="9" stroke-linecap="round"><path d="M170 198L142 168M179 196L168 132M195 196L190 111M212 196L214 114M227 196L239 140"/><path d="M138 163L132 157M129 154L124 150M168 122L166 109M166 101L166 96M166 91L166 90M190 101L191 80M191 73L191 62M191 57L191 55M214 104L215 88M215 81L215 76M215 72L215 71M239 132L240 121M240 115L240 109M240 104L240 103"/></g>
+<g fill="none" stroke="#e8dbc2" stroke-width="6" stroke-linecap="round"><path d="M170 198L142 168M179 196L168 132M195 196L190 111M212 196L214 114M227 196L239 140"/><path d="M138 163L132 157M129 154L124 150M168 122L166 109M166 101L166 96M166 91L166 90M190 101L191 80M191 73L191 62M191 57L191 55M214 104L215 88M215 81L215 76M215 72L215 71M239 132L240 121M240 115L240 109M240 104L240 103"/></g>
+<!-- long-axis guide moves with hand -->
+<path d="M200 226L200 55" stroke="#325d53" stroke-width="1.6" stroke-dasharray="4 5" opacity=".5"/>
+</g>
+<g id="muscles" stroke-linecap="round" stroke-linejoin="round">
+<path d="M185 367Q173 337 177 307Q178 286 186 273Q194 287 193 311Q191 344 185 367Z" fill="#8c2859" opacity=".75" stroke="#8c2859" stroke-width="2"/>
+<path d="M235 367Q247 337 239 309Q236 284 228 273Q220 293 223 314Q229 344 235 367Z" fill="#006258" opacity=".52" stroke="#006258" stroke-width="2" stroke-dasharray="7 4"/>
+<path id="fcr" fill="none" stroke="#8c2859" stroke-width="6"/><path id="fcu" fill="none" stroke="#006258" stroke-width="6" stroke-dasharray="8 5"/>
+<text x="121" y="341" font-size="18" font-weight="bold" fill="#8c2859">A</text><path d="M138 336L184 335" stroke="#8c2859" stroke-width="1.6"/>
+<text x="275" y="341" font-size="18" font-weight="bold" fill="#006258">B</text><path d="M270 336L234 335" stroke="#006258" stroke-width="1.6" stroke-dasharray="3 2"/>
+</g><circle cx="200" cy="226" r="4" fill="#1b403c"/><text x="200" y="398" font-size="13" text-anchor="middle" fill="#405c5e">前腕は固定</text>
+</svg><p id="pose" class="stage-note" aria-live="off">基準位</p>
+<div><button id="play" aria-pressed="false">連続再生</button><button data-p="0" aria-pressed="true">基準位</button><button data-p="-22" aria-pressed="false">橈屈</button><button data-p="32" aria-pressed="false">尺屈</button></div>
+<label><input id="layer" type="checkbox" checked> 筋の模式表示</label>
+<p id="key" class="legend"><b class="a"><span class="swatch"></span>A 橈側手根屈筋（赤紫・実線）</b><br>橈屈（外転）と掌屈に関与。<br><b class="b"><span class="swatch"></span>B 尺側手根屈筋（青緑・破線）</b><br>尺屈（内転）と掌屈に関与。</p>
+<p class="muted">手根骨と手を一体として回転させる教育用モデルです。2筋のみを模式的に前腕上に示し、筋の正確な起始・停止、伸筋の協働、手根骨間の滑り、靱帯、筋力や実際の関節軸は再現していません。角度は教材の設定値で、正常可動域ではありません。</p></section>
+<section id="questionArea"><h2>小テスト</h2><div><button id="practice" aria-pressed="true">練習：すぐ解説</button><button id="check" aria-pressed="false">確認：最後に採点</button></div><p id="hint" class="muted">モデルを見ながら回答できます。</p><div id="qs"></div><button id="grade">採点する</button><p id="score" role="status"></p></section></div>
+<details id="sources"><summary>事実票・出典</summary><ul>
+<li>WD-01：手関節の外転・内転は、手を左右に傾ける運動である。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/9-5-types-of-body-movements/">Douglas College Human Anatomy and Physiology I（第1版、2017）§9.5</a>。</li>
+<li>WD-02：解剖学的肢位の橈骨は母指側、尺骨は反対側。手根骨間と橈骨手根関節が手関節運動に関わる。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-2-bones-of-the-upper-limb/">同 §8.2、Radius・Carpal Bones</a>。</li>
+<li>WD-03：橈側手根屈筋は掌屈と外転、尺側手根屈筋は掌屈と内転に作用する。<a href="https://pressbooks.bccampus.ca/apdouglas2017/back-matter/glossary/">Anatomy and Physiology!（Douglas College/OpenStax系、Glossaryの FCR・FCU 項目）</a>。</li>
+<li>WD-M：前腕を固定し手の全体を回転させる、軸・角度・筋腱の線形は教材固有の単純化。</li>
+</ul><p class="muted">資料は各ページに明示された <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>（特記を除く）。同一OpenStax系統の教科書であり、独立した裏付け文献とは数えません。図・設問・日本語説明は独自作成。事実票は正式登録前。回答の保存・送信はありません。</p></details></main>
+<script>
+const $=s=>document.querySelector(s),poses=[...document.querySelectorAll('[data-p]')];let raf=0,angle=0,playing=false,started=null;
+function draw(a,label){angle=a;$('#hand').setAttribute('transform','rotate('+a+' 200 226)');const r=a*Math.PI/180;const point=(x,y)=>[200+x*Math.cos(r)-y*Math.sin(r),226+x*Math.sin(r)+y*Math.cos(r)];const xy=p=>p.map(v=>v.toFixed(1)).join(' ');
+$('#fcr').setAttribute('d','M186 273 Q181 240 '+xy(point(-23,-27)));
+$('#fcu').setAttribute('d','M228 273 Q230 244 '+xy(point(26,-12)));
+$('#pose').textContent=(label||'')+' ｜ 模型 '+Math.abs(Math.round(a))+'°'}
+function stop(){playing=false;cancelAnimationFrame(raf);$('#play').textContent='連続再生';$('#play').setAttribute('aria-pressed','false')}
+function loop(t){if(!playing)return;if(started===null)started=t;const v=Math.sin((t-started)/700),a=v>=0?32*v:22*v;draw(a,Math.abs(a)<1?'基準位付近':a<0?'橈屈｜親指側':'尺屈｜小指側');raf=requestAnimationFrame(loop)}
+$('#play').onclick=()=>{if(playing){stop();return}playing=true;started=null;poses.forEach(b=>b.setAttribute('aria-pressed','false'));$('#play').textContent='一時停止';$('#play').setAttribute('aria-pressed','true');raf=requestAnimationFrame(loop)};
+poses.forEach(b=>b.onclick=()=>{stop();poses.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw(Number(b.dataset.p),b.textContent)});
+$('#layer').onchange=e=>{$('#muscles').style.display=e.target.checked?'':'none';$('#key').hidden=!e.target.checked};
+const questions=[
+['基本｜前腕を固定して手を親指側へ傾ける運動は？',['橈屈','尺屈','前腕の回内'],0,'母指側に手を傾けるのは橈屈です。','WD-01/02'],
+['基本｜尺屈に関わる屈筋は？',['橈側手根屈筋','上腕二頭筋','尺側手根屈筋'],2,'尺側手根屈筋は手関節内転（尺屈）と掌屈に関わります。','WD-03'],
+['応用｜橈側手根屈筋と尺側手根屈筋に共通する作用は？',['肘関節伸展','手関節掌屈','前腕回外'],1,'2筋はともに掌屈作用を持ち、偏位方向が異なります。','WD-03'],
+['応用｜この2次元模式図で判断できることは？',['手根骨それぞれの移動量','個人の正常可動域','手全体の橈屈・尺屈の方向'],2,'手を一体として動かすモデルで、個別骨の動きや正常値を示していません。','WD-M']];
+let exam=false,locked=false,ans=[];
+function feedback(i){const q=questions[i];return (ans[i]===q[2]?'正解。':'正答：'+q[1][q[2]]+'。')+q[3]+'（'+q[4]+'）'}
+function reset(useExam){exam=useExam;locked=false;ans=[];$('#model').hidden=exam;if(exam)stop();$('#practice').setAttribute('aria-pressed',String(!exam));$('#check').setAttribute('aria-pressed',String(exam));$('#hint').textContent=exam?'モデルを隠し、全問回答後に解説を表示します。':'モデルを見ながら回答できます。';$('#score').textContent='';$('#qs').innerHTML=questions.map((q,i)=>'<fieldset><legend>'+q[0]+'</legend>'+q[1].map((o,j)=>'<label class="option"><input type="radio" name="q'+i+'" value="'+j+'"> '+o+'</label>').join('')+'<p class="feedback" id="fb'+i+'" aria-live="polite" hidden></p></fieldset>').join('');document.querySelectorAll('#qs input').forEach((el)=>el.onchange=()=>{if(locked)return;const i=Number(el.name.slice(1));ans[i]=Number(el.value);$('#score').textContent='';if(!exam)show(i)})}
+function show(i){const el=$('#fb'+i);el.hidden=false;el.textContent=feedback(i)}
+$('#practice').onclick=()=>reset(false);$('#check').onclick=()=>reset(true);
+$('#grade').onclick=()=>{if(questions.some((_,i)=>ans[i]===undefined)){$('#score').textContent='未回答の設問があります。';return}$('#score').textContent=questions.filter((q,i)=>ans[i]===q[2]).length+' / '+questions.length+' 問正解';if(exam){questions.forEach((_,i)=>show(i));locked=true;document.querySelectorAll('#qs input').forEach(x=>x.disabled=true)}};
+
+const originalReset=reset;
+$('#practice').onclick=()=>{ $('#sources').hidden=false;originalReset(false)};
+$('#check').onclick=()=>{ $('#sources').hidden=true;originalReset(true)};
+if(location.protocol==='file:')$('#hub').hidden=true;draw(0,'基準位');reset(false);
+</script></body></html>
