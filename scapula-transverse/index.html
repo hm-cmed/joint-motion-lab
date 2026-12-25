@@ -1,0 +1,50 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>肩甲骨の外転・内転｜Joint Motion Lab</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f1;color:#122d30;font:16px/1.7 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:22px}h1{font-size:clamp(26px,5vw,48px);line-height:1.2;margin:.2em 0}.eyebrow{letter-spacing:.13em;font-weight:700;color:#32645e}.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}section,details{background:white;border-radius:18px;padding:18px;border:1px solid #ccdcd7;margin-bottom:14px}svg{width:100%;height:auto;background:#f6faf8;border-radius:12px;display:block}button{border:1px solid #32645e;background:#fff;color:#123d3a;border-radius:8px;padding:9px 11px;font:inherit;cursor:pointer;margin:4px 4px 4px 0}button[aria-pressed=true],#grade{background:#16534b;color:#fff}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #815324;outline-offset:3px}fieldset{margin:9px 0;border:1px solid #bdcfca;border-radius:8px}label.option{display:block;cursor:pointer;padding:3px}legend{font-weight:700}.legend{font-size:.9rem}.a{color:#8c2859}.b{color:#006258}.c{color:#965100}.feedback{background:#edf3f1;padding:8px;margin:5px 0;border-radius:8px}.muted{font-size:.9rem;color:#405c5e}a{color:#115a52}h2{margin-top:0}.stage-note{margin:.5em 0}[hidden]{display:none!important}@media(max-width:720px){.grid{grid-template-columns:1fr}main{padding:12px}section{padding:13px}}
+</style><style>button{min-height:44px}#pose{font-weight:700}.legend b{display:inline-block}</style></head><body><main><a id="hub" href="../index.html">部位一覧</a><p class="eyebrow">JOINT MOTION LAB / 上肢</p><h1>肩甲骨の外転・内転</h1><p id="intro">肩を前に突き出すとき（外転・protraction）と、肩甲骨を背骨側へ寄せるとき（内転・retraction）の違いを学びます。</p><div class="grid"><section id="model"><h2>動きを見る</h2>
+<svg viewBox="0 0 400 380" role="img" aria-labelledby="st sd"><title id="st">右肩甲骨の外転・内転（上から見た水平断の模式図）</title><desc id="sd">前方は画面上、後方は下、右は画面右。胸郭は固定し、肩甲骨が胸郭に沿って前外側または後内側に移動する概略。前鋸筋と大菱形筋は色と線種で区別しています。</desc>
+<text x="200" y="26" font-size="16" font-weight="bold" text-anchor="middle" fill="#405c5e">前方 ↑</text><text x="200" y="362" font-size="16" font-weight="bold" text-anchor="middle" fill="#405c5e">↓ 後方</text><text x="368" y="45" font-size="14" text-anchor="end" fill="#405c5e">右（上面）</text>
+<ellipse cx="200" cy="165" rx="112" ry="85" fill="#e8dbc2" stroke="#655742" stroke-width="3"/><ellipse cx="200" cy="165" rx="96" ry="69" fill="#f6faf8" stroke="#ac9a7e" stroke-width="1.5"/><path d="M200 49V293" stroke="#7d9990" stroke-width="2" stroke-dasharray="5 6"/><text x="200" y="158" text-anchor="middle" font-size="16" fill="#405c5e">胸郭（固定）</text>
+<rect x="187" y="245" width="26" height="24" rx="6" fill="#e8dbc2" stroke="#655742" stroke-width="2"/><path d="M200 269 L200 278 196 279" fill="none" stroke="#655742" stroke-width="3"/><text x="178" y="287" text-anchor="end" font-size="14" fill="#405c5e">胸椎</text>
+<path d="M232 250 Q287 245 315 204 Q343 159 326 115" fill="none" stroke="#627e70" stroke-width="2" stroke-dasharray="5 5"/><path d="M319 126L326 115 338 122" stroke="#627e70" stroke-width="2" fill="none"/>
+<g id="muscles" fill="none" stroke-linecap="round"><path id="serr" stroke="#8c2859" stroke-width="12"/><path id="rhom" stroke="#006258" stroke-width="10" stroke-dasharray="5 4"/><path d="M342 106 L309 147" stroke="#8c2859" stroke-width="1.5" fill="none"/><text id="alabel" fill="#8c2859" font-size="19" font-weight="bold">A</text><text id="blabel" fill="#006258" font-size="19" font-weight="bold">B</text></g>
+<g id="blade"><path d="M231 250 Q254 248 273 236L302 213 Q316 204 318 215 L308 227 279 245 240 259Z" fill="#e8dbc2" stroke="#655742" stroke-width="3"/><circle cx="237" cy="253" r="4" fill="#655742"/><path d="M305 217 L315 213" stroke="#655742" stroke-width="4" stroke-linecap="round"/></g>
+<text id="scapLabel" font-size="15" font-weight="700" fill="#405c5e" text-anchor="middle">肩甲骨</text>
+<text x="28" y="320" font-size="13" fill="#405c5e">※ 胸郭に沿う方向を示す模式図</text>
+</svg>
+<p id="pose" class="stage-note">基準位</p><div><button id="play" aria-pressed="false">連続再生</button><button data-p="12" aria-pressed="false">内転</button><button data-p="0" aria-pressed="true">基準位</button><button data-p="-28" aria-pressed="false">外転</button></div>
+<label><input id="layer" type="checkbox" checked> 筋の模式表示</label><p id="key" class="legend"><b class="a">A 実線：前鋸筋</b><br>肩甲骨を前方へ動かす外転に働く<br><b class="b">B 破線：大菱形筋</b><br>肩甲骨を脊柱側へ寄せる内転に働く</p><p class="muted">上面から見た胸郭の簡略投影です。肩甲骨は実際には胸郭に沿って複雑に動きます。本模型では前後・内外方向のみを強調し、肩甲骨の傾斜・回旋や鎖骨の連動、筋力、起始停止の詳細は表示しません。模型の変位は正常可動域ではありません。</p></section>
+<section><h2>小テスト</h2><div><button id="practice" aria-pressed="true">練習：すぐ解説</button><button id="check" aria-pressed="false">確認：最後に採点</button></div><p id="hint" class="muted">モデルを見ながら回答できます。</p><div id="qs"></div><button id="grade">採点する</button><p id="score" role="status"></p></section></div>
+<details id="sources"><summary>事実票・出典</summary><ul>
+<li>SPR-01：肩甲骨の外転は肩を前へ出す動き、内転は背骨側へ寄せる動き。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/9-5-types-of-body-movements/">Douglas College 第1版 §9.5 Protraction and Retraction</a></li>
+<li>SPR-02：前鋸筋は肩甲骨の外転に働く。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/">第1版 §11.5 表8</a></li>
+<li>SPR-03：大菱形筋は肩甲骨を脊柱側に寄せる内転に働く。<a href="https://pressbooks.bccampus.ca/dcbiol11031109/chapter/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs/">第1版 §11.5 本文・表8</a></li>
+<li>SPR-M：胸郭を固定した上面投影と単純な移動を用いる教材上の仮定。</li></ul><p class="muted">Douglas College Human Anatomy and Physiology I（第1版・2017、Rice University ©1999–2016）。両章とも特記を除き <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。同一教材系統。原図・原文を転用せず独自の模式図と設問を作成。事実票は正式登録前（2026年12月25日確認）。回答の保存・送信はありません。</p></details></main>
+<script>
+const $=(s)=>document.querySelector(s),poses=[...document.querySelectorAll('[data-p]')];let raf=0,angle=0,playing=false,started=null;
+function draw(a,label){angle=a;$('#blade').setAttribute('transform','rotate('+a+' 200 165)');
+const r=a*Math.PI/180;const target=(x,y)=>[200+x*Math.cos(r)-y*Math.sin(r),165+x*Math.sin(r)+y*Math.cos(r)];const xy=(p)=>p.map(v=>v.toFixed(1)).join(' ');
+let medial=target(37,88),lat=target(114,49);
+$('#serr').setAttribute('d','M306 148 Q319 214 '+xy(medial));
+$('#rhom').setAttribute('d','M205 262 Q220 275 '+xy(medial));
+const midpoint=(p,q)=>[(p[0]+q[0])/2,(p[1]+q[1])/2];
+const al=midpoint([306,165],medial),bl=midpoint([205,262],medial);
+[['#alabel',[344,101]],['#blabel',[bl[0]-14,bl[1]+29]],['#scapLabel',[lat[0]+7,lat[1]+28]]].forEach(([id,pt])=>{$(id).setAttribute('x',pt[0]);$(id).setAttribute('y',pt[1])});
+if(label)$('#pose').textContent=label}
+function stop(){playing=false;cancelAnimationFrame(raf);$('#play').textContent='連続再生';$('#play').setAttribute('aria-pressed','false')}
+function loop(t){if(!playing)return;if(started===null)started=t;const d=(t-started)/950,a=-8+20*Math.cos(d);draw(a,a>9?'内転位に近い':a<-22?'外転位に近い':Math.sin(d)>0?'外転方向｜前外側へ':'内転方向｜背骨側へ');raf=requestAnimationFrame(loop)}
+$('#play').onclick=()=>{if(playing){stop();return}playing=true;started=null;poses.forEach(b=>b.setAttribute('aria-pressed','false'));$('#play').textContent='一時停止';$('#play').setAttribute('aria-pressed','true');raf=requestAnimationFrame(loop)};
+poses.forEach(b=>b.onclick=()=>{stop();poses.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw(Number(b.dataset.p),b.textContent)});
+$('#layer').onchange=e=>{$('#muscles').style.display=e.target.checked?'':'none';$('#key').hidden=!e.target.checked};
+const questions=[
+['基本｜肩を前へ出すときの肩甲骨の運動は？',['内転','外転','挙上'],1,'肩を前へ出す動きは肩甲骨の外転です。','SPR-01'],
+['基本｜肩甲骨外転に働く筋は？',['前鋸筋','大菱形筋','肩甲挙筋'],0,'前鋸筋は肩甲骨を前方へ動かす外転に働きます。','SPR-02'],
+['応用｜左右の肩甲骨を背骨に近づけるとき、関与する筋は？',['大腰筋','大菱形筋','大腿直筋'],1,'大菱形筋は肩甲骨の内転に働きます。','SPR-03'],
+['応用｜この模型から直接確認できることは？',['筋の発揮する力','個人の正常可動域','胸郭に対する肩甲骨の動く方向'],2,'模式図は運動方向を示し、筋力・正常可動域を測定するものではありません。','SPR-M']];
+let exam=false,locked=false,ans=[];
+function feedback(i){const q=questions[i];return (ans[i]===q[2]?'正解。':'正答：'+q[1][q[2]]+'。')+q[3]+'（'+q[4]+'）'}
+function reset(useExam){exam=useExam;locked=false;ans=[];$('#model').hidden=exam;$('#sources').hidden=exam;$('#intro').hidden=exam;if(exam)stop();$('#practice').setAttribute('aria-pressed',String(!exam));$('#check').setAttribute('aria-pressed',String(exam));$('#hint').textContent=exam?'モデルを隠し、全問回答後に解説を表示します。':'モデルを見ながら回答できます。';$('#score').textContent='';$('#qs').innerHTML=questions.map((q,i)=>'<fieldset><legend>'+q[0]+'</legend>'+q[1].map((o,j)=>'<label class="option"><input type="radio" name="q'+i+'" value="'+j+'"> '+o+'</label>').join('')+'<p class="feedback" id="fb'+i+'" aria-live="polite" hidden></p></fieldset>').join('');document.querySelectorAll('#qs input').forEach((el)=>el.onchange=()=>{if(locked)return;const i=Number(el.name.slice(1));ans[i]=Number(el.value);$('#score').textContent='';if(!exam)show(i)})}
+function show(i){const el=$('#fb'+i);el.hidden=false;el.textContent=feedback(i)}
+$('#practice').onclick=()=>reset(false);$('#check').onclick=()=>reset(true);
+$('#grade').onclick=()=>{if(questions.some((_,i)=>ans[i]===undefined)){$('#score').textContent='未回答の設問があります。';return}$('#score').textContent=questions.filter((q,i)=>ans[i]===q[2]).length+' / '+questions.length+' 問正解';if(exam){questions.forEach((_,i)=>show(i));locked=true;document.querySelectorAll('#qs input').forEach(x=>x.disabled=true)}};
+if(location.protocol==='file:')$('#hub').hidden=true;draw(0,'基準位');reset(false);
+</script></body></html>
